@@ -1,0 +1,2413 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <title>Finanzas Fran</title>
+    <meta name="theme-color" content="#004481">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Finanzas Fran">
+    <link rel="icon" type="image/png" href="data:image/png;base64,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">
+    <link rel="apple-touch-icon" href="data:image/png;base64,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">
+    <link id="pwaManifestLink" rel="manifest" href="">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'Inter', 'Segoe UI', 'Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+    <style>
+        body { -webkit-tap-highlight-color: transparent; }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+        .dark .glass-nav { background: rgba(15, 23, 42, 0.94); }
+        .bbva-gradient {
+            background: linear-gradient(135deg, #061b3a 0%, #004481 55%, #0e7490 100%);
+        }
+        .dark .bbva-gradient {
+            background: linear-gradient(135deg, #020617 0%, #0c2d5c 60%, #155e75 100%);
+        }
+        .tab-view { display: none; }
+        .tab-view.active { display: block; animation: fadeFast 0.14s ease-out; }
+        @keyframes fadeFast {
+            from { opacity: 0; transform: translateY(3px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .chevron { transition: transform 0.16s ease; }
+        .chevron.rotated { transform: rotate(180deg); }
+        .toast-enter { animation: fadeFast 0.18s ease-out; }
+    </style>
+</head>
+<body class="bg-slate-100/80 dark:bg-slate-950 text-slate-800 dark:text-slate-100 pb-28">
+
+    <!-- Toast flotante -->
+    <div id="toastContainer" class="fixed top-4 inset-x-4 z-[60] max-w-md mx-auto pointer-events-none flex flex-col gap-2"></div>
+
+    <!-- Cabecera -->
+    <header class="bbva-gradient text-white pt-5 pb-6 px-4 sm:px-5 rounded-b-[2rem] shadow-lg">
+        <div class="max-w-3xl mx-auto">
+            <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
+                <div class="flex items-center gap-3">
+                    <img src="data:image/png;base64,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" alt="Finanzas Fran" class="w-10 h-10 rounded-full object-cover border-2 border-white/35 shadow-md shrink-0">
+                    <div>
+                        <h1 class="text-lg sm:text-xl font-extrabold tracking-tight leading-tight">Finanzas Fran</h1>
+                    </div>
+                </div>
+
+                <!-- Controles Periodo + Dark Mode -->
+                <div class="flex items-center gap-1.5">
+                    <select id="modoPeriodo" onchange="actualizarOpcionesPeriodo(); actualizarVista();" class="bg-white/15 hover:bg-white/20 text-white border border-white/25 rounded-xl px-2.5 py-1.5 text-xs font-semibold focus:outline-none">
+                        <option value="TODOS" class="text-slate-800">Todo</option>
+                        <option value="ANIO" class="text-slate-800">Año</option>
+                        <option value="MES" class="text-slate-800">Mes</option>
+                    </select>
+                    <select id="filtroPeriodo" onchange="actualizarVista()" class="hidden bg-white/15 hover:bg-white/20 text-white border border-white/25 rounded-xl px-2.5 py-1.5 text-xs font-semibold focus:outline-none">
+                    </select>
+                    <button onclick="toggleDarkMode()" id="btnDarkMode" class="w-8 h-8 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 flex items-center justify-center text-sm" title="Tema claro/oscuro">
+                        🌙
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tarjeta Hero Balance -->
+            <div class="bg-white/10 border border-white/15 rounded-2xl p-4">
+                <div class="flex justify-between items-start gap-2">
+                    <div>
+                        <p class="text-[10px] uppercase tracking-widest text-sky-200 font-bold">Flujo Neto (Ingresos − Gastos − Inv.)</p>
+                        <p id="balanceNeto" class="text-3xl font-black tracking-tight mt-0.5 text-white">0,00 €</p>
+                    </div>
+                    <div class="text-right">
+                        <span id="etiquetaPeriodoActual" class="inline-block text-[10px] bg-white/15 px-2.5 py-0.5 rounded-full text-sky-100 font-semibold">Historial Completo</span>
+                        <p id="tasaAhorroBadge" class="text-[11px] font-bold text-emerald-300 mt-1">Ahorro + Inv.: 0%</p>
+                    </div>
+                </div>
+
+                <!-- 3 KPIs separados -->
+                <div class="grid grid-cols-3 gap-2 mt-4 pt-3.5 border-t border-white/15">
+                    <div class="bg-white/5 rounded-xl p-2 border border-white/10">
+                        <p class="text-[10px] text-emerald-200 font-semibold flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Ingresos
+                        </p>
+                        <p id="totalIngresos" class="text-xs sm:text-sm font-extrabold text-emerald-300 mt-0.5 truncate">0,00 €</p>
+                    </div>
+                    <div class="bg-white/5 rounded-xl p-2 border border-white/10">
+                        <p class="text-[10px] text-rose-200 font-semibold flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-rose-400"></span> Gasto Neto
+                        </p>
+                        <p id="totalGastos" class="text-xs sm:text-sm font-extrabold text-rose-300 mt-0.5 truncate">0,00 €</p>
+                    </div>
+                    <div class="bg-white/5 rounded-xl p-2 border border-white/10">
+                        <p class="text-[10px] text-indigo-200 font-semibold flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span> Inversión
+                        </p>
+                        <p id="totalInversion" class="text-xs sm:text-sm font-extrabold text-indigo-300 mt-0.5 truncate">0,00 €</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor Principal -->
+    <main class="max-w-3xl mx-auto px-3.5 sm:px-4 pt-4">
+
+        <!-- ================= PESTAÑA 1: RESUMEN ================= -->
+        <section id="view-resumen" class="tab-view active space-y-4">
+
+            <!-- Medias Diarias del Periodo Seleccionado -->
+            <div class="grid grid-cols-3 gap-2.5">
+                <div class="bg-white dark:bg-slate-900 p-3 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800">
+                    <p class="text-[10px] font-bold uppercase text-emerald-600 dark:text-emerald-400">Ingresos / Día</p>
+                    <p id="kpiIngresoDia" class="text-sm font-extrabold text-slate-800 dark:text-white mt-0.5">0,00 €</p>
+                </div>
+                <div class="bg-white dark:bg-slate-900 p-3 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800">
+                    <p class="text-[10px] font-bold uppercase text-rose-600 dark:text-rose-400">Gasto / Día</p>
+                    <p id="kpiGastoDia" class="text-sm font-extrabold text-slate-800 dark:text-white mt-0.5">0,00 €</p>
+                </div>
+                <div class="bg-white dark:bg-slate-900 p-3 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800">
+                    <p class="text-[10px] font-bold uppercase text-indigo-600 dark:text-indigo-400">Inversión / Día</p>
+                    <p id="kpiInversionDia" class="text-sm font-extrabold text-slate-800 dark:text-white mt-0.5">0,00 €</p>
+                </div>
+            </div>
+
+            <!-- Gráfico de Evolución Temporal -->
+            <div class="bg-white dark:bg-slate-900 p-4 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800">
+                <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
+                    <div>
+                        <h3 class="font-bold text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400">Evolución Financiera</h3>
+                        <p id="subtituloEvolucion" class="text-[11px] text-slate-400">Barras + línea de tendencia de ahorro e inversión</p>
+                    </div>
+                    <select id="modoLineaTendencia" onchange="renderizarGraficoEvolucion()" class="text-[10px] font-bold px-2.5 py-1 rounded-full bg-sky-50 dark:bg-sky-950/60 text-sky-800 dark:text-sky-300 border border-sky-200/80 dark:border-sky-800 focus:outline-none">
+                        <option value="NOMINA_TEND">💼 Tendencia: Nómina</option>
+                        <option value="GASTO_TEND">📉 Tendencia: Gastos</option>
+                        <option value="INV_TEND">📈 Tendencia: Inversiones</option>
+                    </select>
+                </div>
+                <div class="h-48">
+                    <canvas id="graficoEvolucion"></canvas>
+                </div>
+            </div>
+
+            <!-- Gráficos Donut (Sincronizados con el periodo seleccionado) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="bg-white dark:bg-slate-900 p-4 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800">
+                    <div class="flex justify-between items-center gap-1 mb-2">
+                        <h3 class="font-bold text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400">Gastos e Inversiones</h3>
+                        <span id="badgeDonutGastos" class="text-[10px] font-bold text-rose-600 bg-rose-50 dark:bg-rose-950/60 dark:text-rose-300 px-2 py-0.5 rounded-full truncate max-w-[115px]">Todo</span>
+                    </div>
+                    <div id="wrapGraficoGastos" class="h-64 flex items-center justify-center relative">
+                        <canvas id="graficoGastos"></canvas>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 p-4 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800">
+                    <div class="flex justify-between items-center gap-1 mb-2">
+                        <h3 class="font-bold text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400">Fuentes de Ingreso</h3>
+                        <span id="badgeDonutIngresos" class="text-[10px] font-bold text-emerald-600 bg-emerald-50 dark:bg-emerald-950/60 dark:text-emerald-300 px-2 py-0.5 rounded-full truncate max-w-[115px]">Todo</span>
+                    </div>
+                    <div id="wrapGraficoIngresos" class="h-64 flex items-center justify-center relative">
+                        <canvas id="graficoIngresos"></canvas>
+                    </div>
+                </div>
+            </div>
+
+                        <!-- Hitos & Compromisos Acumulados (Préstamo papá y Casa Quart) -->
+            <div class="bg-white dark:bg-slate-900 p-4 sm:p-5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800 space-y-3">
+                <div class="flex justify-between items-center gap-2">
+                    <div>
+                        <h3 class="font-bold text-sm text-slate-800 dark:text-white">Hitos y Compromisos</h3>
+                        <p class="text-[11px] text-slate-400">Acumulado histórico real (se actualiza con cada pago nuevo)</p>
+                    </div>
+                    <button onclick="toggleEditorHitos()" class="text-[11px] font-bold text-sky-700 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/60 hover:bg-sky-100 px-2.5 py-1 rounded-xl transition">
+                        ✏️ Ajustar cifras
+                    </button>
+                </div>
+
+                <!-- Panel editable desplegable (oculto por defecto) -->
+                <div id="panelEditarHitos" class="hidden p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 space-y-3 text-xs">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="space-y-1.5">
+                            <p class="font-extrabold text-amber-700 dark:text-amber-300">👨‍👦 Préstamo papá</p>
+                            <div class="grid grid-cols-2 gap-1.5">
+                                <div>
+                                    <label class="block text-[9.5px] uppercase font-bold text-slate-400">Total Préstamo (€)</label>
+                                    <input type="number" step="0.01" id="editTotalPapa" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-2 py-1.5 text-xs font-bold">
+                                </div>
+                                <div>
+                                    <label class="block text-[9.5px] uppercase font-bold text-slate-400">Pagos previos fuera BBVA (€)</label>
+                                    <input type="number" step="0.01" id="editPrevioPapa" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-2 py-1.5 text-xs font-bold">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="space-y-1.5">
+                            <p class="font-extrabold text-sky-700 dark:text-sky-300">🏗️ Casa Quart</p>
+                            <div class="grid grid-cols-2 gap-1.5">
+                                <div>
+                                    <label class="block text-[9.5px] uppercase font-bold text-slate-400">Precio Total Casa (€)</label>
+                                    <input type="number" step="0.01" id="editTotalQuart" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-2 py-1.5 text-xs font-bold">
+                                </div>
+                                <div>
+                                    <label class="block text-[9.5px] uppercase font-bold text-slate-400">Pagos previos fuera BBVA (€)</label>
+                                    <input type="number" step="0.01" id="editPrevioQuart" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-2 py-1.5 text-xs font-bold">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-end gap-2">
+                        <button onclick="resetearHitosDefecto()" class="text-[11px] font-semibold text-slate-500 hover:text-slate-700 px-2.5 py-1.5">Restaurar valores</button>
+                        <button onclick="guardarConfigHitos()" class="bg-sky-600 hover:bg-sky-700 text-white font-bold text-[11px] px-3.5 py-1.5 rounded-xl">Guardar cambios</button>
+                    </div>
+                </div>
+
+                <!-- Tarjetas de Préstamo papá y Casa Quart -->
+                <div id="contenedorHitosEspecificos" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+            </div>
+
+            <!-- Desglose por Categoría con Desplegable Lazy -->
+            <div class="bg-white dark:bg-slate-900 p-4 sm:p-5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800">
+                <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
+                    <div>
+                        <h3 class="font-bold text-sm text-slate-800 dark:text-white">Desglose por Categoría</h3>
+                        <p class="text-[11px] text-slate-400">Toca una categoría para desplegar lo que suma (+) y resta (−)</p>
+                    </div>
+                    <div class="inline-flex bg-slate-100 dark:bg-slate-800 p-0.5 rounded-xl text-[11px] font-bold">
+                        <button onclick="cambiarModoDesglose('NETO')" id="btnDesgNeto" class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-sky-700 dark:text-sky-300 shadow-sm">Neto</button>
+                        <button onclick="cambiarModoDesglose('GASTOS')" id="btnDesgGastos" class="px-2.5 py-1 rounded-lg text-slate-500 dark:text-slate-400">Salidas</button>
+                        <button onclick="cambiarModoDesglose('INGRESOS')" id="btnDesgIngresos" class="px-2.5 py-1 rounded-lg text-slate-500 dark:text-slate-400">Entradas</button>
+                    </div>
+                </div>
+
+                <div id="resumenCategorias" class="space-y-2.5"></div>
+            </div>
+        </section>
+
+        <!-- ================= PESTAÑA 2: COMPARATIVA ================= -->
+        <section id="view-comparativa" class="tab-view space-y-4">
+            <div class="bg-white dark:bg-slate-900 p-4 sm:p-5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800 space-y-4">
+                <div class="flex justify-between items-center gap-2">
+                    <div>
+                        <h2 class="font-bold text-base text-slate-800 dark:text-white">Comparativa de Periodos</h2>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Importe bruto (€) y variación porcentual (%)</p>
+                    </div>
+                    <select id="compTipoPeriodo" onchange="actualizarSelectoresComparativa(); calcularComparativa();" class="bg-violet-50 dark:bg-violet-950/60 border border-violet-200 dark:border-violet-800 rounded-xl px-3 py-1.5 text-xs font-bold text-violet-700 dark:text-violet-300">
+                        <option value="MES">Mes vs Mes</option>
+                        <option value="ANIO">Año vs Año</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3 bg-slate-50 dark:bg-slate-800/70 p-3 rounded-2xl border border-slate-200/60 dark:border-slate-700">
+                    <div>
+                        <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Periodo Base (Antes)</label>
+                        <select id="compPeriodoA" onchange="calcularComparativa()" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-2.5 py-2 text-xs font-bold text-slate-700 dark:text-slate-200"></select>
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-bold uppercase text-violet-500 dark:text-violet-400 mb-1">Periodo Comparado (Nuevo)</label>
+                        <select id="compPeriodoB" onchange="calcularComparativa()" class="w-full bg-white dark:bg-slate-900 border border-violet-300 dark:border-violet-700 rounded-xl px-2.5 py-2 text-xs font-bold text-violet-800 dark:text-violet-300"></select>
+                    </div>
+                </div>
+
+                <div id="compResultadosGlobales" class="grid grid-cols-2 gap-2.5"></div>
+
+                <div class="pt-2">
+                    <div class="h-44">
+                        <canvas id="graficoComparativa"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 p-4 sm:p-5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800 space-y-3">
+                <div class="flex justify-between items-center">
+                    <h3 class="font-bold text-sm text-slate-800 dark:text-white">Variación por Categoría</h3>
+                    <span class="text-[10px] font-semibold text-slate-400">Importe bruto (€) y %</span>
+                </div>
+                <div id="compResultadosCategorias" class="space-y-2.5"></div>
+            </div>
+        </section>
+
+        <!-- ================= PESTAÑA 3: HISTORIAL ================= -->
+        <section id="view-movimientos" class="tab-view space-y-3.5">
+            <div class="bg-white dark:bg-slate-900 p-3.5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800 space-y-2.5">
+                <input type="text" id="buscador" oninput="onBuscarInput()" placeholder="🔍 Buscar comercio, bizum, supermercado, seguro..." class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3.5 py-2.5 text-xs focus:outline-none focus:border-orange-500">
+                <div class="grid grid-cols-2 gap-2">
+                    <select id="filtroTipo" onchange="resetHistorialYRender()" class="bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200">
+                        <option value="TODOS">Todos los tipos</option>
+                        <option value="gasto">Solo Salidas (−)</option>
+                        <option value="ingreso">Solo Entradas (+)</option>
+                    </select>
+                    <select id="filtroCategoriaHistorial" onchange="resetHistorialYRender()" class="bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200">
+                        <option value="TODAS">Todas las categorías</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="contadorHistorial" class="text-[11px] font-semibold text-slate-400 px-1"></div>
+            <div id="listaMovimientosMobile" class="space-y-2.5"></div>
+            <div id="btnCargarMasCont" class="hidden pt-1">
+                <button onclick="cargarMasHistorial()" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 font-bold py-3 rounded-2xl text-xs shadow-sm">
+                    Cargar más movimientos...
+                </button>
+            </div>
+        </section>
+
+        <!-- ================= PESTAÑA 4: IMPORTAR Y AÑADIR ================= -->
+        <section id="view-anadir" class="tab-view space-y-4">
+            <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800">
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="font-bold text-base text-slate-800 dark:text-white">Importar Extracto BBVA</h2>
+                    <span class="text-[10px] bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 px-2.5 py-1 rounded-full font-bold uppercase">Multianual</span>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-4 leading-relaxed">
+                    Sube tus archivos <strong>Excel (.xlsx / .xls)</strong> o <strong>CSV</strong> de BBVA (puedes seleccionar varios a la vez). Reconoce automáticamente Coches, Viajes, Transporte, Inversiones, Casa Quart y Préstamo papá sin duplicar apuntes.
+                </p>
+                <label class="flex flex-col items-center justify-center w-full py-7 border-2 border-dashed border-emerald-300 dark:border-emerald-700 rounded-2xl cursor-pointer bg-emerald-50/50 dark:bg-emerald-950/20 active:bg-emerald-100/60">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white flex items-center justify-center text-xl mb-2 shadow-md">📥</div>
+                    <span class="text-sm font-bold text-emerald-900 dark:text-emerald-300">Toca para seleccionar Excel / CSV</span>
+                    <span id="estadoImportacion" class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Admite uno o varios archivos a la vez</span>
+                    <input type="file" id="fileInput" multiple class="hidden" onchange="procesarArchivosBBVA(event)">
+                </label>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800">
+                <h2 class="font-bold text-base text-slate-800 dark:text-white mb-4">Nuevo Movimiento Manual</h2>
+                <form id="formMovimiento" onsubmit="agregarMovimiento(event)" class="space-y-3.5">
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Tipo</label>
+                            <select id="tipo" class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2.5 text-sm font-semibold">
+                                <option value="gasto">Salida (−)</option>
+                                <option value="ingreso">Entrada (+)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Fecha</label>
+                            <input type="date" id="fecha" required class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2.5 text-sm">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Categoría</label>
+                            <select id="categoria" class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2.5 text-sm"></select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Importe (€)</label>
+                            <input type="number" id="importe" step="0.01" min="0.01" placeholder="0.00" required class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2.5 text-sm font-bold">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Concepto</label>
+                        <input type="text" id="concepto" placeholder="Ej. Gasolina Ballenoil, Hotel Venecia, Mercadona..." required class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2.5 text-sm">
+                    </div>
+
+                    <button type="submit" class="w-full bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-bold py-3 rounded-xl text-sm shadow-md">
+                        Guardar Movimiento
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ================= PESTAÑA 5: AJUSTES ================= -->
+        <section id="view-ajustes" class="tab-view space-y-4">
+            <div class="bg-sky-50/80 dark:bg-sky-950/30 p-4 rounded-2xl border border-sky-200/80 dark:border-sky-900/70 space-y-1.5">
+                <h2 class="font-bold text-sm text-sky-900 dark:text-sky-300 flex items-center gap-1.5">📲 Cómo crear el icono en Android</h2>
+                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Android bloquea poner accesos directos de archivos locales (<code class="text-[11px] bg-white/70 dark:bg-slate-800 px-1 rounded">file://</code>). Para tener el icono circular de <strong>Finanzas Fran</strong> en tu pantalla como una app nativa:
+                </p>
+                <ol class="text-[11px] text-slate-600 dark:text-slate-300 list-decimal pl-4 space-y-1 pt-0.5">
+                    <li>Sube este archivo HTML a <strong>tiiny.host</strong> o <strong>app.netlify.com/drop</strong> (gratis, 30 segundos, sin registro complicado) para obtener un enlace <code class="text-[10px]">https://...</code>.</li>
+                    <li>Abre ese enlace en <strong>Google Chrome</strong> en tu Android.</li>
+                    <li>Pulsa los tres puntos (<strong>⋮</strong>) → <strong>«Instalar aplicación»</strong> o <strong>«Añadir a pantalla de inicio»</strong>.</li>
+                </ol>
+            </div>
+            <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800 space-y-3">
+                <h2 class="font-bold text-base text-slate-800 dark:text-white">Clasificación Automática</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Actualiza la categoría de tus movimientos guardados según las reglas activas.</p>
+                <button onclick="reclasificarTodo()" class="w-full bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-bold py-3 px-4 rounded-xl text-xs shadow-md">
+                    ✨ Actualizar categorías ahora
+                </button>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800 space-y-3">
+                <h2 class="font-bold text-base text-slate-800 dark:text-white">Reglas Automáticas Propias</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Si el concepto contiene una palabra clave, se asignará automáticamente a la categoría elegida.</p>
+                <div class="space-y-2">
+                    <input type="text" id="reglaKeyword" placeholder="Si el concepto contiene... (ej. tallers, bonpreu)" class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2.5 text-xs">
+                    <div class="flex gap-2">
+                        <select id="reglaCategoria" class="flex-1 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2.5 text-xs font-semibold"></select>
+                        <button onclick="agregarReglaPersonalizada()" class="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2.5 rounded-xl text-xs font-bold shrink-0">Guardar</button>
+                    </div>
+                </div>
+                <div id="listaReglasPropias" class="space-y-1.5 pt-1"></div>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800">
+                <h2 class="font-bold text-base text-slate-800 dark:text-white mb-1">Crear Nueva Categoría</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-3">Añade categorías personalizadas a tu lista.</p>
+                <div class="flex gap-2">
+                    <input type="text" id="nuevaCatNombre" placeholder="Ej. Mascotas, Hobby, Regalos..." class="flex-1 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2.5 text-xs">
+                    <button onclick="crearCategoria()" class="bg-slate-900 dark:bg-slate-700 text-white px-4 py-2.5 rounded-xl text-xs font-bold">
+                        Añadir
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800 space-y-3">
+                <h2 class="font-bold text-base text-slate-800 dark:text-white">Exportación, App HTML y Copias</h2>
+                <button onclick="descargarHTMLApp()" class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-sky-600 to-cyan-600 hover:from-sky-700 hover:to-cyan-700 text-white font-extrabold py-3 px-4 rounded-xl text-xs shadow-sm transition">
+                    <span>🌐</span> Descargar archivo .HTML de la web (para subir a Tiiny.host)
+                </button>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                    <button onclick="exportarExcelClasificado()" class="flex items-center justify-center gap-1.5 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 text-emerald-800 dark:text-emerald-300 font-bold py-3 px-3 rounded-xl text-xs border border-emerald-200/60 dark:border-emerald-800">
+                        <span>📊</span> Exportar Excel
+                    </button>
+                    <button onclick="exportarJSON()" class="flex items-center justify-center gap-1.5 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-800 dark:text-slate-200 font-bold py-3 px-3 rounded-xl text-xs">
+                        <span>💾</span> Copia .JSON
+                    </button>
+                    <label class="flex items-center justify-center gap-1.5 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-800 dark:text-slate-200 font-bold py-3 px-3 rounded-xl text-xs cursor-pointer">
+                        <span>📂</span> Restaurar .JSON
+                        <input type="file" id="importJsonInput" class="hidden" onchange="importarJSON(event)">
+                    </label>
+                </div>
+
+                <div class="pt-2 border-t border-slate-100 dark:border-slate-800">
+                    <button onclick="borrarTodo()" class="w-full bg-rose-50 dark:bg-rose-950/40 hover:bg-rose-100 text-rose-600 dark:text-rose-400 font-bold py-3 rounded-xl text-xs">
+                        🗑️ Borrar todos los movimientos guardados
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BARRA DE NAVEGACIÓN INFERIOR CON ICONOS DE COLORES -->
+    <nav class="fixed bottom-0 inset-x-0 glass-nav border-t border-slate-200/80 dark:border-slate-800 z-50">
+        <div class="max-w-3xl mx-auto grid grid-cols-5 h-[4.5rem] px-1">
+            <button onclick="cambiarTab('resumen')" id="nav-resumen" class="nav-btn flex flex-col items-center justify-center gap-1">
+                <div class="nav-pill w-10 h-7 rounded-2xl flex items-center justify-center bg-sky-500/15">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 3a9 9 0 1 0 9 9h-9V3z" fill="#0ea5e9" opacity="0.28"/>
+                        <path d="M12 3a9 9 0 1 0 9 9h-9V3z" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M15.5 3.7A9.03 9.03 0 0 1 20.3 8.5H15.5V3.7z" fill="#38bdf8" stroke="#0284c7" stroke-width="1.8" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="nav-label text-[10px] font-extrabold text-sky-600 dark:text-sky-400">Resumen</span>
+            </button>
+
+            <button onclick="cambiarTab('comparativa')" id="nav-comparativa" class="nav-btn flex flex-col items-center justify-center gap-1">
+                <div class="nav-pill w-10 h-7 rounded-2xl flex items-center justify-center opacity-80">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="12" width="4.5" height="8" rx="1.5" fill="#c4b5fd" stroke="#7c3aed" stroke-width="1.8"/>
+                        <rect x="9.75" y="7" width="4.5" height="13" rx="1.5" fill="#a78bfa" stroke="#7c3aed" stroke-width="1.8"/>
+                        <rect x="16.5" y="3.5" width="4.5" height="16.5" rx="1.5" fill="#8b5cf6" stroke="#6d28d9" stroke-width="1.8"/>
+                    </svg>
+                </div>
+                <span class="nav-label text-[10px] font-semibold text-slate-500 dark:text-slate-400">Comparar</span>
+            </button>
+
+            <button onclick="cambiarTab('movimientos')" id="nav-movimientos" class="nav-btn flex flex-col items-center justify-center gap-1">
+                <div class="nav-pill w-10 h-7 rounded-2xl flex items-center justify-center opacity-80">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+                        <rect x="4" y="3.5" width="16" height="17" rx="3" fill="#fed7aa" opacity="0.55" stroke="#ea580c" stroke-width="1.8"/>
+                        <path d="M8 8.5h8M8 12.5h8M8 16.5h5" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="nav-label text-[10px] font-semibold text-slate-500 dark:text-slate-400">Historial</span>
+            </button>
+
+            <button onclick="cambiarTab('anadir')" id="nav-anadir" class="nav-btn flex flex-col items-center justify-center gap-1">
+                <div class="nav-pill w-10 h-7 rounded-2xl flex items-center justify-center opacity-80">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="9" fill="#34d399" opacity="0.28" stroke="#059669" stroke-width="1.9"/>
+                        <path d="M12 8v8M8 12h8" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="nav-label text-[10px] font-semibold text-slate-500 dark:text-slate-400">Importar</span>
+            </button>
+
+            <button onclick="cambiarTab('ajustes')" id="nav-ajustes" class="nav-btn flex flex-col items-center justify-center gap-1">
+                <div class="nav-pill w-10 h-7 rounded-2xl flex items-center justify-center opacity-80">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" fill="#f472b6" stroke="#db2777" stroke-width="1.8"/>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" stroke="#db2777" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="nav-label text-[10px] font-semibold text-slate-500 dark:text-slate-400">Ajustes</span>
+            </button>
+        </div>
+    </nav>
+
+    <script>
+        // Categorías limpias y unificadas según tus especificaciones
+        const CAT_META = {
+            "Inversiones":                       { icon: "📈", color: "#4f46e5" },
+            "Casa Quart":                        { icon: "🏗️", color: "#0284c7" },
+            "Préstamo papá":                     { icon: "👨‍👦", color: "#d97706" },
+            "Vivienda / Alquiler":               { icon: "🏠", color: "#0ea5e9" },
+            "Supermercado y Alimentación":       { icon: "🛒", color: "#10b981" },
+            "Restaurantes y Ocio":               { icon: "🍽️", color: "#f97316" },
+            "Coches":                            { icon: "🚗", color: "#dc2626" },
+            "Transporte":                        { icon: "🚆", color: "#06b6d4" },
+            "Viajes":                            { icon: "✈️", color: "#8b5cf6" },
+            "Suministros":                       { icon: "⚡", color: "#eab308" },
+            "Salud, Deporte y Cuidado Personal": { icon: "💪", color: "#14b8a6" },
+            "Compras, Ropa y Regalos":           { icon: "🛍️", color: "#ec4899" },
+            "Seguros, Impuestos y Formación":    { icon: "🛡️", color: "#6366f1" },
+            "Suscripciones y Digital":           { icon: "📱", color: "#3b82f6" },
+            "Transferencias":                    { icon: "🔁", color: "#64748b" },
+            "Otros Gastos":                      { icon: "📦", color: "#94a3b8" },
+            "Nómina / Salario":                  { icon: "💼", color: "#059669" },
+            "Indemnizaciones y Seguros":         { icon: "🏛️", color: "#b45309" },
+            "Otros Ingresos":                    { icon: "✨", color: "#22c55e" }
+        };
+
+        const CATEGORIAS_DEFAULT = Object.keys(CAT_META);
+
+        // Mapeo de nombres de categorías antiguos a los nuevos
+        const MIGRACION_CATEGORIAS = {
+            "Inversiones (DEGIRO / Renta 4 / Brokers)": "Inversiones",
+            "Inversiones y Dividendos": "Inversiones",
+            "Vivienda / Alquiler / Hogar": "Vivienda / Alquiler",
+            "Vivienda / Alquiler / Hipoteca": "Vivienda / Alquiler",
+            "Suministros (Luz, Agua, Gas, Internet)": "Suministros",
+            "Liquidación Tarjeta Crédito": "Compras, Ropa y Regalos",
+            "Traspasos entre Cuentas Propias": "Transferencias",
+            "Transferencias Enviadas": "Transferencias",
+            "Transferencias Recibidas": "Transferencias",
+            "Transferencias y Bizum Enviados": "Transferencias",
+            "Devoluciones / Bizum": "Restaurantes y Ocio",
+            "Bizum Enviados (Sin concepto)": "Restaurantes y Ocio",
+            "Bizum Recibidos (Sin concepto)": "Restaurantes y Ocio"
+        };
+
+        const HITOS_DEFAULT = {
+            papaTotal: 25600.00,
+            papaPrevio: 1265.60,
+            quartTotal: 239078.40,
+            quartPrevio: 0.00
+        };
+        let movimientos = JSON.parse(localStorage.getItem('bbva_movimientos')) || [];
+        let categoriasLista = JSON.parse(localStorage.getItem('bbva_categorias_v9')) || [...CATEGORIAS_DEFAULT];
+        let reglasPropias = JSON.parse(localStorage.getItem('bbva_reglas_propias')) || [];
+        let configHitos = JSON.parse(localStorage.getItem('bbva_config_hitos')) || { ...HITOS_DEFAULT };
+        let modoDesglose = 'NETO';
+        let categoriasAbiertas = new Set();
+        let limiteHistorial = 60;
+        let tabActual = 'resumen';
+        let cacheDesgloseActual = {};
+        let debounceTimer = null;
+
+        let chartGastosInstance = null;
+        let chartIngresosInstance = null;
+        let chartEvolucionInstance = null;
+        let chartComparativaInstance = null;
+
+        const TAB_STYLES = {
+            resumen:     { pill: 'bg-sky-500/15',     text: 'text-sky-600 dark:text-sky-400' },
+            comparativa: { pill: 'bg-violet-500/15',  text: 'text-violet-600 dark:text-violet-400' },
+            movimientos: { pill: 'bg-orange-500/15',  text: 'text-orange-600 dark:text-orange-400' },
+            anadir:      { pill: 'bg-emerald-500/15', text: 'text-emerald-600 dark:text-emerald-400' },
+            ajustes:     { pill: 'bg-pink-500/15',    text: 'text-pink-600 dark:text-pink-400' }
+        };
+
+        function inicializarManifestPWA() {
+            try {
+                const iconUrl = document.querySelector('link[rel="icon"]').href;
+                const manifestObj = {
+                    name: "Finanzas Fran",
+                    short_name: "Finanzas Fran",
+                    description: "Control de gastos, ingresos e inversiones BBVA",
+                    start_url: window.location.href.split('#')[0],
+                    display: "standalone",
+                    background_color: "#061b3a",
+                    theme_color: "#004481",
+                    orientation: "portrait",
+                    icons: [
+                        { src: iconUrl, sizes: "128x128", type: "image/png", purpose: "any maskable" },
+                        { src: iconUrl, sizes: "192x192", type: "image/png", purpose: "any" },
+                        { src: iconUrl, sizes: "512x512", type: "image/png", purpose: "any" }
+                    ]
+                };
+                const blob = new Blob([JSON.stringify(manifestObj)], { type: 'application/manifest+json' });
+                const manifestLink = document.getElementById('pwaManifestLink');
+                if (manifestLink) manifestLink.href = URL.createObjectURL(blob);
+            } catch (e) { /* Ignorar en file:// */ }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            inicializarManifestPWA();
+            if (localStorage.getItem('bbva_dark_mode') === 'true') {
+                document.documentElement.classList.add('dark');
+                document.getElementById('btnDarkMode').textContent = '☀️';
+            }
+
+            // Limpiar categorías obsoletas y asegurar las nuevas
+            categoriasLista = categoriasLista.filter(c => !MIGRACION_CATEGORIAS[c] && c !== "Transporte, Coche y Viajes");
+            CATEGORIAS_DEFAULT.forEach(c => {
+                if (!categoriasLista.includes(c)) categoriasLista.push(c);
+            });
+
+            // Migrar movimientos existentes al nuevo esquema y reglas
+            let cambiados = 0;
+            movimientos.forEach(m => {
+                if (MIGRACION_CATEGORIAS[m.categoria]) {
+                    m.categoria = MIGRACION_CATEGORIAS[m.categoria];
+                    cambiados++;
+                }
+                if (m.categoria === "Transporte, Coche y Viajes") {
+                    m.categoria = detectarCategoriaAutomatica(m.concepto, m.tipo);
+                    cambiados++;
+                }
+            });
+            reglasPropias.forEach(r => {
+                if (MIGRACION_CATEGORIAS[r.categoria]) r.categoria = MIGRACION_CATEGORIAS[r.categoria];
+            });
+            if (cambiados > 0) guardarDatos();
+
+            document.getElementById('fecha').valueAsDate = new Date();
+            actualizarSelectCategorias();
+            actualizarOpcionesPeriodo();
+            actualizarSelectoresComparativa();
+            renderizarReglasPropias();
+            actualizarVista();
+        });
+
+        function toggleDarkMode() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            localStorage.setItem('bbva_dark_mode', isDark);
+            document.getElementById('btnDarkMode').textContent = isDark ? '☀️' : '🌙';
+            actualizarVista();
+            if (tabActual === 'comparativa') calcularComparativa();
+        }
+
+        function escapeHTML(str) {
+            return String(str).replace(/[&<>"']/g, m => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[m]));
+        }
+
+        function normalizarTexto(s) {
+            return String(s || '').toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ").trim();
+        }
+
+        function esCategoriaInversion(cat) {
+            return normalizarTexto(cat) === 'inversiones' || normalizarTexto(cat).includes('inversion');
+        }
+
+        function esCategoriaTransferencia(cat) {
+            return normalizarTexto(cat) === 'transferencias';
+        }
+
+        function iconoCategoria(cat) {
+            return (CAT_META[cat] && CAT_META[cat].icon) || '🏷️';
+        }
+
+        function colorCategoria(cat, idx = 0) {
+            if (CAT_META[cat] && CAT_META[cat].color) return CAT_META[cat].color;
+            const fallback = ['#0ea5e9', '#8b5cf6', '#f97316', '#10b981', '#ec4899', '#eab308', '#14b8a6', '#6366f1'];
+            return fallback[idx % fallback.length];
+        }
+
+        function mostrarToast(mensaje, botonTexto = null, onClickFn = null) {
+            const cont = document.getElementById('toastContainer');
+            const div = document.createElement('div');
+            div.className = "toast-enter pointer-events-auto bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 flex items-center justify-between gap-3 text-xs";
+            div.innerHTML = `<span class="font-medium leading-snug">${mensaje}</span>`;
+            if (botonTexto && onClickFn) {
+                const btn = document.createElement('button');
+                btn.className = "bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold px-3 py-1.5 rounded-xl shrink-0 text-[11px]";
+                btn.textContent = botonTexto;
+                btn.onclick = () => { onClickFn(); div.remove(); };
+                div.appendChild(btn);
+            }
+            cont.appendChild(div);
+            setTimeout(() => { if (div.parentNode) div.remove(); }, botonTexto ? 6000 : 2800);
+        }
+
+        function cambiarTab(tabId) {
+            tabActual = tabId;
+            document.querySelectorAll('.tab-view').forEach(el => el.classList.remove('active'));
+            document.getElementById(`view-${tabId}`).classList.add('active');
+
+            Object.keys(TAB_STYLES).forEach(k => {
+                const btn = document.getElementById(`nav-${k}`);
+                const pill = btn.querySelector('.nav-pill');
+                const label = btn.querySelector('.nav-label');
+                const style = TAB_STYLES[k];
+                pill.className = `nav-pill w-10 h-7 rounded-2xl flex items-center justify-center ${k === tabId ? style.pill : 'opacity-80'}`;
+                label.className = `nav-label text-[10px] ${k === tabId ? 'font-extrabold ' + style.text : 'font-semibold text-slate-500 dark:text-slate-400'}`;
+            });
+
+            if (tabId === 'comparativa') {
+                actualizarSelectoresComparativa();
+                calcularComparativa();
+            } else if (tabId === 'movimientos') {
+                renderizarHistorialActual();
+            }
+            window.scrollTo({ top: 0 });
+        }
+
+        function guardarDatos() {
+            localStorage.setItem('bbva_movimientos', JSON.stringify(movimientos));
+            localStorage.setItem('bbva_categorias_v9', JSON.stringify(categoriasLista));
+            localStorage.setItem('bbva_reglas_propias', JSON.stringify(reglasPropias));
+            localStorage.setItem('bbva_config_hitos', JSON.stringify(configHitos));
+        }
+
+        function actualizarSelectCategorias() {
+            ['categoria', 'reglaCategoria'].forEach(id => {
+                const sel = document.getElementById(id);
+                if (!sel) return;
+                const val = sel.value;
+                sel.innerHTML = categoriasLista.map(cat => `<option value="${escapeHTML(cat)}">${iconoCategoria(cat)} ${escapeHTML(cat)}</option>`).join('');
+                if (categoriasLista.includes(val)) sel.value = val;
+            });
+
+            const selHist = document.getElementById('filtroCategoriaHistorial');
+            if (selHist) {
+                const prev = selHist.value;
+                selHist.innerHTML = '<option value="TODAS">Todas las categorías</option>' +
+                    categoriasLista.map(cat => `<option value="${escapeHTML(cat)}">${iconoCategoria(cat)} ${escapeHTML(cat)}</option>`).join('');
+                if (categoriasLista.includes(prev)) selHist.value = prev;
+            }
+        }
+
+        function crearCategoria() {
+            const nombre = document.getElementById('nuevaCatNombre').value.trim();
+            if (!nombre) return;
+            if (!categoriasLista.includes(nombre)) {
+                categoriasLista.unshift(nombre);
+                guardarDatos();
+                actualizarSelectCategorias();
+                actualizarVista();
+                document.getElementById('nuevaCatNombre').value = '';
+                mostrarToast(`✅ Categoría "${nombre}" añadida.`);
+            }
+        }
+
+        function agregarReglaPersonalizada() {
+            const kw = normalizarTexto(document.getElementById('reglaKeyword').value);
+            const cat = document.getElementById('reglaCategoria').value;
+            if (!kw) return;
+            reglasPropias = reglasPropias.filter(r => r.keyword !== kw);
+            reglasPropias.unshift({ keyword: kw, categoria: cat });
+            guardarDatos();
+            document.getElementById('reglaKeyword').value = '';
+            renderizarReglasPropias();
+            mostrarToast(`✨ Regla guardada: "${kw}" → ${cat}`, "Aplicar ya", () => reclasificarTodo());
+        }
+
+        function eliminarReglaPropia(kw) {
+            reglasPropias = reglasPropias.filter(r => r.keyword !== kw);
+            guardarDatos();
+            renderizarReglasPropias();
+        }
+
+        function renderizarReglasPropias() {
+            const cont = document.getElementById('listaReglasPropias');
+            if (!cont) return;
+            if (reglasPropias.length === 0) {
+                cont.innerHTML = `<p class="text-[11px] text-slate-400 italic">Aún no has creado reglas personalizadas.</p>`;
+                return;
+            }
+            cont.innerHTML = reglasPropias.map(r => `
+                <div class="flex items-center justify-between gap-2 bg-slate-50 dark:bg-slate-800/80 px-3 py-2 rounded-xl border border-slate-200/60 dark:border-slate-700 text-xs">
+                    <div class="truncate">
+                        <span class="font-bold text-pink-600 dark:text-pink-400">"${escapeHTML(r.keyword)}"</span>
+                        <span class="text-slate-400 mx-1">→</span>
+                        <span class="font-semibold text-slate-700 dark:text-slate-200">${escapeHTML(r.categoria)}</span>
+                    </div>
+                    <button onclick="eliminarReglaPropia('${escapeHTML(r.keyword)}')" class="text-slate-400 hover:text-rose-500 font-bold px-1.5">✕</button>
+                </div>
+            `).join('');
+        }
+
+        function agregarMovimiento(e) {
+            e.preventDefault();
+            const tipo = document.getElementById('tipo').value;
+            const fecha = document.getElementById('fecha').value;
+            const categoria = document.getElementById('categoria').value;
+            const importe = parseFloat(document.getElementById('importe').value);
+            const concepto = document.getElementById('concepto').value.trim();
+
+            movimientos.push({
+                id: Date.now() + Math.random(),
+                tipo,
+                fecha,
+                categoria,
+                importe,
+                concepto
+            });
+
+            guardarDatos();
+            actualizarOpcionesPeriodo();
+            actualizarSelectoresComparativa();
+            actualizarVista();
+            document.getElementById('importe').value = '';
+            document.getElementById('concepto').value = '';
+            mostrarToast("✅ Movimiento guardado.");
+            cambiarTab('resumen');
+        }
+
+        function eliminarMovimiento(id) {
+            movimientos = movimientos.filter(m => m.id !== id);
+            guardarDatos();
+            actualizarOpcionesPeriodo();
+            actualizarVista();
+        }
+
+        function cambiarCategoriaMovimiento(id, nuevaCat) {
+            const mov = movimientos.find(m => m.id === id);
+            if (!mov) return;
+            mov.categoria = nuevaCat;
+            guardarDatos();
+            actualizarVista();
+
+            const baseComercio = mov.concepto.split(' - ')[0].trim();
+            const baseNorm = normalizarTexto(baseComercio);
+            if (baseNorm.length >= 3 && !['bizum', 'transferencia realizada', 'transferencia recibida', 'pago de adeudo directo sepa', 'recibo tarjeta credito'].includes(baseNorm)) {
+                const iguales = movimientos.filter(m => m.id !== id && normalizarTexto(m.concepto.split(' - ')[0]) === baseNorm && m.categoria !== nuevaCat);
+                if (iguales.length > 0) {
+                    mostrarToast(
+                        `Hay ${iguales.length} mov. más de "${baseComercio}".`,
+                        `Cambiar todos`,
+                        () => {
+                            iguales.forEach(m => m.categoria = nuevaCat);
+                            reglasPropias = reglasPropias.filter(r => r.keyword !== baseNorm);
+                            reglasPropias.unshift({ keyword: baseNorm, categoria: nuevaCat });
+                            guardarDatos();
+                            renderizarReglasPropias();
+                            actualizarVista();
+                            mostrarToast(`✅ ${iguales.length} actualizados y regla guardada.`);
+                        }
+                    );
+                }
+            }
+        }
+
+        function reclasificarTodo() {
+            let actualizados = 0;
+            movimientos.forEach(m => {
+                const nueva = detectarCategoriaAutomatica(m.concepto, m.tipo);
+                if (m.categoria !== nueva) {
+                    m.categoria = nueva;
+                    actualizados++;
+                }
+            });
+            guardarDatos();
+            actualizarVista();
+            mostrarToast(`✨ ${actualizados} movimientos actualizados.`);
+            cambiarTab('resumen');
+        }
+
+        // ================= MOTOR DE AUTOCLASIFICACIÓN v9 =================
+        function detectarCategoriaAutomatica(concepto, tipo) {
+            const c = normalizarTexto(concepto);
+
+            // 0. REGLAS PERSONALIZADAS DEL USUARIO
+            for (const regla of reglasPropias) {
+                if (regla.keyword && c.includes(regla.keyword)) {
+                    return regla.categoria;
+                }
+            }
+
+            // 1. CASA QUART
+            const casaQuartKw = [
+                'portal 2d', 'escalera 2d', 'esc 2 6d', 'esc. 2 6d', 'escalera 2 6d',
+                'portal 2 planta 6', 'planta 6 letra d', 'vivienda portal 2',
+                'casa quart', 'terrazas del turia', 'libra gp', 'quart de poblet', 'reserva esc 2'
+            ];
+            if (casaQuartKw.some(k => c.includes(k))) {
+                return "Casa Quart";
+            }
+
+            // 2. PRÉSTAMO PAPÁ
+            if (c.includes('manutencion') || c.includes('prestamo papa')) {
+                return "Préstamo papá";
+            }
+
+            // 3. INVERSIONES
+            const invKw = [
+                'degiro', 'flatex', 'renta 4', 'renta4', 'alias frangll', 'alias: frangll', 'frangll',
+                'numantia', 'trade republic', 'traderepublic', 'myinvestor', 'indexa', 'interactive brokers', 'ibkr',
+                'inversion', 'invertir', 'fondo', 'etf', 'acciones', 'bolsa', 'broker', 'cripto', 'binance', 'kraken', 'coinbase',
+                'tesoro y politica financiera', 'letras del tesoro', 'openbank', "cuenta 3'04", 'cuenta 3,04', 'revolut'
+            ];
+            if (invKw.some(k => c.includes(k))) {
+                return "Inversiones";
+            }
+
+            // 4. INDEMNIZACIONES Y SEGUROS (Solo ingresos)
+            const indemKw = [
+                'insurance', 'indemnizacion', 'indemnizaciones', 'mutua', 'seguros', 'reaseguros', 'aseguradora',
+                'siniestro', 'mapfre', 'allianz', 'axa', 'zurich', 'generali', 'everest', 'svrne', 'linea directa', 'pelayo', 'ocaso', 'adeslas', 'sanitas'
+            ];
+            if (tipo === 'ingreso' && indemKw.some(k => c.includes(k))) {
+                return "Indemnizaciones y Seguros";
+            }
+
+            // 5. NÓMINA / SALARIO
+            if (tipo === 'ingreso' && ['nomina', 'haberes', 'salario', 'inem', 'desempleo', 'sepe', 'pension', 'casfid'].some(k => c.includes(k))) {
+                return "Nómina / Salario";
+            }
+
+            // 6. VIAJES (Italia, Venecia, Treviso, NY, Bahamas, Ordesa, hoteles, vuelos, cruceros, Booking, Airbnb...)
+            const viajesKw = [
+                'vueling', 'ryanair', 'iberia', 'aireuropa', 'easyjet', 'lufthansa', 'ita airways', 'aena', 'aeropuerto',
+                'crucero', 'cruceiro', 'msc meraviglia', 'ocean cay', 'viaje', 'hotel', 'myrhotels', 'booking', 'airbnb', 'hostal', 'apartamento turistico',
+                'venezia', 'venice', 'venezi', 'burano', 'murano', 'treviso', 'morosini', 'acqua alta', 'schiavi', 'piazzale rom',
+                'spritzeat', 'dal moros', 'antico capon', 'toletta', 'farini', 'puppa', 'veneto', 'emporio del grano', 'gallonetto', 'bailo', 'approdo', 'fond.nuove', 'futuradue',
+                'italia', 'italiana', 'roma', 'milano', 'milan', 'firenze', 'florencia', 'napoli',
+                'new york', 'manhattan', 'brooklyn', 'dumbo', 'hudson yards', 'canaveral', 'kennedy space', 'bahamas', 'nassau',
+                'ainsa', 'arazas', 'sarvise', 'broto', 'ordesa', 'monte perdido', 'chulilla', 'zaragoza', 'zaragozano', 'calamocha'
+            ];
+            if (viajesKw.some(k => c.includes(k))) {
+                return "Viajes";
+            }
+
+            // 7. COCHES (Ballenoil, gasolineras, ITV/Sitval, talleres, parking, peajes, seguro coche, DGT)
+            const cochesKw = [
+                'ballenoil', 'plenoil', 'petroprix', 'repsol', 'cepsa', 'bp ', 'galp', 'shell', 'moeve',
+                'gasolinera', 'gasolina', 'carburante', 'carburantes', 'benzina', 'golosan gas', 'combustible', 'e.s.', 'e.s.c.', 'estacion de servicio', 'areas ',
+                'parking', 'parkings', 'aparcamiento', 'peaje', 'autopista', 'itv', 'sitval', 'taller', 'talleres', 'norauto', 'feuvert', 'mecanico', 'neumatico',
+                'coche', 'civic', 'lavadero', 'dgt', 'mutua madrilena'
+            ];
+            if (cochesKw.some(k => c.includes(k))) {
+                return "Coches";
+            }
+
+            // 8. TRANSPORTE (Trenes, metro, bus, taxi, VTC, bici)
+            const transporteKw = [
+                'renfe', 'iryo', 'ouigo', 'alsa', 'emt', 'tmb', 'metro', 'fgv', 'fgc', 'rodalies', 'tranvia',
+                'bus', 'autobus', 'autobuses', 'bizkaibus', 'bilman', 'taxi', 'llic', 'cabify', 'uberpayment', 'uber ', 'freenow', 'bolt', 'bicing', 'valenbisi', 'blablacar'
+            ];
+            if (transporteKw.some(k => c.includes(k)) && !c.includes('uber eats') && !c.includes('uber *eats')) {
+                return "Transporte";
+            }
+
+            // 9. SUSCRIPCIONES Y DIGITAL
+            const suscKw = [
+                'netflix', 'spotify', 'disney', 'prime video', 'amazon prime', 'hbo', 'dazn', 'filmin', 'movistar+',
+                'apple.com/bill', 'icloud', 'google one', 'google storage', 'youtube', 'chatgpt', 'openai', 'adobe',
+                'lightroom', 'microsoft', 'dropbox', 'patreon', 'twitch', 'audible', 'playstation', 'xbox', 'nintendo', 'steam', 'riot', 'win cdkey'
+            ];
+            if (suscKw.some(k => c.includes(k))) {
+                return "Suscripciones y Digital";
+            }
+
+            // 10. SUPERMERCADOS Y ALIMENTACIÓN
+            const superKw = [
+                'mercadona', 'consum', 'carrefour', 'bonpreu', 'bon preu', 'esclat', 'caprabo', 'condis',
+                'charter', 'sorli', 'ametller', 'alcampo', 'dia ', ' dia', 'maxi dia', 'lidl', 'aldi', 'eroski',
+                'spar', 'masymas', 'mas y mas', 'family cash', 'supercor', 'hipercor', 'veritas', 'sirena',
+                'primaprix', 'bonarea', 'bon area', 'guissona', 'vidal tiendas', 'kuups', 'suma ', 'coaliment',
+                'plusfresc', 'cal fruitos', 'alimerka', 'coviran', 'froiz', 'ahorramas', 'gadis', 'bm super', 'supeco', 'costco', 'makro',
+                'mercat ', 'mercado ', 'market', 'markt', 'supermercado', 'supermercat', 'hipermercado', 'alimentacion',
+                'fruteria', 'fruiteria', 'carniceria', 'carnisseria', 'pescaderia', 'peixateria', 'charcuteria', 'polleria',
+                'panaderia', 'fleca', 'forn ', 'horno ', 'baker', 'farineta', 'bolleria', 'pasteleria', 'pastisseria',
+                'menjars', 'congelados', 'ultramari', 'herbolario', 't323', 'expramllul', 'express pxv', 'xarcuteria', 'queviures', 'colmad'
+            ];
+            if (superKw.some(k => c.includes(k))) {
+                return "Supermercado y Alimentación";
+            }
+
+            // 11. SALUD, DEPORTE Y CUIDADO PERSONAL
+            const saludKw = [
+                'farmacia', 'fcia', 'parafarmacia', 'vivagym', 'gimnasio', 'gym', 'fitness', 'basic fit', 'synergym', 'altafit', 'mcfit', 'dir ',
+                'padel', 'tenis', 'futbol', 'muay', 'boxeo', 'piscina', 'deporte', 'carrera', 'dorsal', 'decathlon', 'sprinter', 'intersport',
+                'myprotein', 'hsn', 'prozis', 'creatina', 'suplemento',
+                'dentista', 'clinica', 'hospital', 'medico', 'fisio', 'fisioterap', 'optica', 'psicolog', 'podolog', 'salud',
+                'barber', 'peluqueria', 'estetica', 'druni', 'primor', 'sephora', 'perfumeria', 'cosmetica', 'impress'
+            ];
+            if (saludKw.some(k => c.includes(k))) {
+                return "Salud, Deporte y Cuidado Personal";
+            }
+
+            // 12. SUMINISTROS
+            const sumKw = [
+                'iberdrola', 'endesa', 'naturgy', 'repsol luz', 'holaluz', 'octopus', 'energia', 'agua', 'emivasa', 'aigues',
+                'digi', 'vodafone', 'movistar', 'orange', 'o2', 'pepephone', 'lowi', 'yoigo', 'masmovil', 'simyo', 'jazztel', 'telefonia', 'fibra', 'internet'
+            ];
+            if (sumKw.some(k => c.includes(k))) {
+                return "Suministros";
+            }
+
+            // 13. VIVIENDA / ALQUILER
+            const vivKw = [
+                'alquiler', 'hipoteca', 'comunidad', 'inmobiliaria', 'vivienda', 'fianza', 'habitacion',
+                'piso barcelona', 'ikea', 'leroy merlin', 'bricomart', 'obramat', 'bauhaus', 'ferreteria',
+                'hogar', 'colchon', 'jysk', 'maisons du monde', 'conforama', 'tedi', 'bazar', 'almohada', 'ropero', 'cajones'
+            ];
+            if (vivKw.some(k => c.includes(k))) {
+                return "Vivienda / Alquiler";
+            }
+
+            // 14. SEGUROS, IMPUESTOS Y FORMACIÓN
+            const segKw = [
+                'seguro', 'mutua', 'mapfre', 'allianz', 'axa', 'zurich', 'generali', 'impuesto', 'ayuntamiento', 'aeat', 'hacienda', 'tasa', 'multa', 'notaria', 'gestoria', 'abogado',
+                'semaf', 'sindicato', 'uni', 'universidad', 'matricula', 'inscripcion', 'academia', 'curso', 'master', 'oposicion', 'informe real decreto', 'repro expres', 'copisteria'
+            ];
+            if (segKw.some(k => c.includes(k))) {
+                return "Seguros, Impuestos y Formación";
+            }
+
+            // 15. COMPRAS, ROPA Y REGALOS (Incluye American Express y Liquidación Tarjeta Crédito)
+            const comprasKw = [
+                'american express', 'amex', 'tarjeta credito', 'tarjeta de credito',
+                'amazon', 'aliexpress', 'temu', 'shein', 'ebay', 'wallapop', 'vinted', 'miravia', 'pccomponentes', 'mediamarkt', 'fnac', 'apple store', 'el corte ingles', 'corte ingles',
+                'zara', 'pull&bear', 'pull and bear', 'bershka', 'stradivarius', 'massimo dutti', 'mango', 'h&m', 'primark', 'uniqlo', 'springfield', 'cortefiel', 'kiabi', 'lefties', 'oysho', 'calzedonia', 'intimissimi', 'nike', 'adidas', 'foot locker', 'jd sports', 'zapatillas', 'ropa', 'chaqueta', 'polo', 'pantalon', 'camiseta', 'traje', 'zapateria',
+                'regalo', 'boda', 'flores', 'floristeria', 'libreria', 'papeleria', 'estanco', 'loteria', 'auriculares', 'movil', 'protector', 'ventilador', 'taza', 'disfraz', 'paypal', 'compra '
+            ];
+            if (comprasKw.some(k => c.includes(k))) {
+                return "Compras, Ropa y Regalos";
+            }
+
+            // 16. RESTAURANTES Y OCIO (Incluye Bizums enviados/recibidos sin concepto y con concepto de comida/ocio)
+            const ocioKw = [
+                'restaurante', 'rte.', 'rte ', 'bar ', ' bar', 'cafeteria', 'cafe', 'coffee', 'starbucks', 'mcdonald', 'mc donald', 'burger', 'bk1', 'bk2', 'bk ', 'kfc', 'popeyes', 'taco bell', 'telepizza', 'domino', 'pizza', 'pizzeria', 'tagliatella',
+                'glovo', 'uber eats', 'uber *eats', 'just eat', 'deliveroo', 'vips', 'foster', 'goiko', 'tgb', '100 montaditos', 'saona', 'voltereta', 'cien montaditos', 'hundred', 'jenkins',
+                'cine', 'kinepolis', 'cinesa', 'yelmo', 'teatro', 'concierto', 'entradas', 'ticketmaster', 'fever', 'dice', 'bigsound', 'gran sonido', 'festival', 'discoteca', 'pub ', 'club ', 'lounge', 'opium',
+                'birra', 'beer', 'cerveceria', 'cerveza', 'copas', 'cubata', 'vermut', 'tapa', 'tapas', 'vino', 'cata',
+                'comida', 'cena', 'almuerzo', 'desayuno', 'merienda', 'bocadillo', 'bocata', 'hamburguesa', 'sushi', 'ramen', 'kebab', 'shawarma', 'donner', 'doner', 'burrito', 'tacos', 'chino', 'thai', 'wok', 'buffet', 'brunch',
+                'helado', 'heladeria', 'gelateria', 'churreria', 'horchateria', 'gastro', 'kitchen', 'bistro', 'taberna', 'tasca', 'brasa', 'asador', 'marisqueria', 'arroceria', 'paella', 'trattoria', 'osteria', 'cantina',
+                'trifasic', 'mocafe', 'panzerotti', 'rincon da terra', 'raco de la mar', 'fumiferro', 'fusta 358', 'antica stazione', 'navia', 'suculent', 'fuji', 'hong kong', 'casa david', 'camaleon', 'trinquet', 'dehesa', 'cal pep',
+                'enrico cordone', "mj's", 'begin ', "l'ultim vago", 'st. patrick', 'solet de sants', 'montcada etxea', 'ca rakel', 'gino banana', 'tagomago', 'las mananitas', 'el cerezo', 'bonavista', 'p amuri', 'llooly',
+                'despedida', 'despeddia', 'chalet', 'fiesta', 'party', 'cumple', 'bolera', 'escape room', 'museo', 'parque', 'portaventura', 'oceanografic', 'bioparc', 'cashless', 'vivaticket', 'groupon', 'bodega', 'pollo carnivoro', 'bebidas', 'zero11',
+                'bizum'
+            ];
+            if (ocioKw.some(k => c.includes(k))) {
+                return "Restaurantes y Ocio";
+            }
+
+            // 17. TRANSFERENCIAS (Unifica traspasos entre cuentas propias, enviadas y recibidas)
+            if (c.includes('transferencia') || c.includes('francisco jose garcia llovera') || c.includes('francisco jos garc a llovera') || c.includes('abono por transferencia')) {
+                return "Transferencias";
+            }
+
+            return tipo === 'ingreso' ? "Otros Ingresos" : "Otros Gastos";
+        }
+
+        // ================= PARSER DE FECHAS MULTIFORMATO (2000 - 2099) =================
+        function normalizarFechaBBVA(valor) {
+            if (valor === null || valor === undefined || valor === '') return null;
+
+            if (valor instanceof Date && !isNaN(valor.getTime())) {
+                const y = valor.getFullYear();
+                if (y >= 2000 && y <= 2099) {
+                    return `${y}-${String(valor.getMonth() + 1).padStart(2, '0')}-${String(valor.getDate()).padStart(2, '0')}`;
+                }
+            }
+
+            if (typeof valor === 'number' && valor > 36526 && valor < 73050) {
+                const utcDays = Math.floor(valor - 25569);
+                const d = new Date(utcDays * 86400 * 1000);
+                if (!isNaN(d.getTime())) {
+                    return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`;
+                }
+            }
+
+            const str = String(valor).trim();
+
+            const matchES = str.match(/^(\d{1,2})[\/\-\.](\d{1,2})[\/\-\.](\d{4})(?:\s.*)?$/);
+            if (matchES) {
+                const d = parseInt(matchES[1], 10);
+                const m = parseInt(matchES[2], 10);
+                const y = parseInt(matchES[3], 10);
+                if (y >= 2000 && y <= 2099 && m >= 1 && m <= 12 && d >= 1 && d <= 31) {
+                    return `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+                }
+            }
+
+            const matchISO = str.match(/^(\d{4})[\/\-\.](\d{1,2})[\/\-\.](\d{1,2})(?:[T\s].*)?$/);
+            if (matchISO) {
+                const y = parseInt(matchISO[1], 10);
+                const m = parseInt(matchISO[2], 10);
+                const d = parseInt(matchISO[3], 10);
+                if (y >= 2000 && y <= 2099 && m >= 1 && m <= 12 && d >= 1 && d <= 31) {
+                    return `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+                }
+            }
+
+            const matchShort = str.match(/^(\d{1,2})[\/\-\.](\d{1,2})[\/\-\.](\d{2})$/);
+            if (matchShort) {
+                const d = parseInt(matchShort[1], 10);
+                const m = parseInt(matchShort[2], 10);
+                const y = 2000 + parseInt(matchShort[3], 10);
+                if (m >= 1 && m <= 12 && d >= 1 && d <= 31) {
+                    return `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+                }
+            }
+
+            return null;
+        }
+
+        function parsearImporteEspañol(val) {
+            if (typeof val === 'number' && !isNaN(val)) return val;
+            if (val === null || val === undefined) return null;
+            let s = String(val).replace(/[€$£\s]/g, '').trim();
+            if (!s || s.includes('/')) return null;
+
+            if (s.includes(',') && s.includes('.')) {
+                if (s.lastIndexOf(',') > s.lastIndexOf('.')) {
+                    s = s.replace(/\./g, '').replace(',', '.');
+                } else {
+                    s = s.replace(/,/g, '');
+                }
+            } else if (s.includes(',')) {
+                s = s.replace(',', '.');
+            }
+            if (/^-?\d+(\.\d+)?$/.test(s)) {
+                const n = parseFloat(s);
+                return isNaN(n) ? null : n;
+            }
+            return null;
+        }
+
+        async function procesarArchivosBBVA(event) {
+            const files = Array.from(event.target.files || []);
+            if (files.length === 0) return;
+
+            const estadoEl = document.getElementById('estadoImportacion');
+            if (estadoEl) estadoEl.textContent = `Procesando ${files.length} archivo(s)...`;
+
+            let totalImportados = 0;
+
+            for (const file of files) {
+                try {
+                    const buffer = await file.arrayBuffer();
+                    const data = new Uint8Array(buffer);
+                    const workbook = XLSX.read(data, { type: 'array', cellDates: false });
+
+                    workbook.SheetNames.forEach(sheetName => {
+                        const worksheet = workbook.Sheets[sheetName];
+                        const filas = XLSX.utils.sheet_to_json(worksheet, { header: 1, defval: '', raw: true });
+
+                        let idxFecha = -1, idxConcepto = -1, idxMovimiento = -1, idxImporte = -1, idxObs = -1;
+
+                        for (let r = 0; r < Math.min(20, filas.length); r++) {
+                            const rowNorm = filas[r].map(c => normalizarTexto(c));
+                            const posImp = rowNorm.findIndex(h => h === 'importe' || h === 'cantidad' || h === 'monto');
+                            const posFec = rowNorm.findIndex(h => h === 'fecha' || h === 'f. operacion' || h === 'fecha operacion' || h === 'fecha valor');
+                            if (posImp !== -1 && posFec !== -1) {
+                                idxImporte = posImp;
+                                const posFecExacta = rowNorm.findIndex(h => h === 'fecha' || h === 'fecha operacion');
+                                idxFecha = posFecExacta !== -1 ? posFecExacta : posFec;
+                                idxConcepto = rowNorm.findIndex(h => h === 'concepto' || h === 'descripcion' || h === 'detalle');
+                                idxMovimiento = rowNorm.findIndex(h => h === 'movimiento' || h === 'tipo');
+                                idxObs = rowNorm.findIndex(h => h === 'observaciones' || h === 'notas');
+                                break;
+                            }
+                        }
+
+                        filas.forEach(cols => {
+                            if (!Array.isArray(cols) || cols.length < 3) return;
+
+                            let fechaStr = null;
+                            let importeNum = null;
+                            let conceptoStr = '';
+
+                            if (idxFecha !== -1 && idxImporte !== -1) {
+                                fechaStr = normalizarFechaBBVA(cols[idxFecha]);
+                                if (!fechaStr) {
+                                    for (let i = 0; i < Math.min(4, cols.length); i++) {
+                                        const f = normalizarFechaBBVA(cols[i]);
+                                        if (f) { fechaStr = f; break; }
+                                    }
+                                }
+                                if (!fechaStr) return;
+
+                                importeNum = parsearImporteEspañol(cols[idxImporte]);
+                                const partes = [];
+                                if (idxConcepto !== -1 && cols[idxConcepto]) partes.push(String(cols[idxConcepto]).trim().replace(/\s+/g, ' '));
+                                if (idxMovimiento !== -1 && cols[idxMovimiento]) partes.push(String(cols[idxMovimiento]).trim().replace(/\s+/g, ' '));
+                                if (idxObs !== -1 && cols[idxObs]) partes.push(String(cols[idxObs]).trim().replace(/\s+/g, ' '));
+                                conceptoStr = partes.filter(Boolean).join(' - ');
+                            } else {
+                                let fechaIdx = -1;
+                                for (let i = 0; i < cols.length; i++) {
+                                    const f = normalizarFechaBBVA(cols[i]);
+                                    if (f) {
+                                        fechaStr = f;
+                                        fechaIdx = i;
+                                        if (i + 1 < cols.length && normalizarFechaBBVA(cols[i + 1])) {
+                                            fechaStr = normalizarFechaBBVA(cols[i + 1]);
+                                            fechaIdx = i + 1;
+                                        }
+                                        break;
+                                    }
+                                }
+                                if (!fechaStr) return;
+
+                                const textos = [];
+                                for (let i = fechaIdx + 1; i < cols.length; i++) {
+                                    const val = cols[i];
+                                    if (val === '' || val === null || val === undefined) continue;
+                                    const num = parsearImporteEspañol(val);
+                                    if (num !== null) {
+                                        if (importeNum === null) importeNum = num;
+                                    } else {
+                                        const strVal = String(val).trim();
+                                        if (strVal !== 'EUR' && strVal.length > 1) {
+                                            textos.push(strVal.replace(/\s+/g, ' '));
+                                        }
+                                    }
+                                }
+                                conceptoStr = textos.join(' - ');
+                            }
+
+                            if (fechaStr && importeNum !== null && importeNum !== 0) {
+                                const tipo = importeNum < 0 ? 'gasto' : 'ingreso';
+                                const absImporte = Math.round(Math.abs(importeNum) * 100) / 100;
+                                const finalConcepto = conceptoStr || 'Movimiento BBVA';
+                                const categoria = detectarCategoriaAutomatica(finalConcepto, tipo);
+
+                                const existe = movimientos.some(m =>
+                                    m.fecha === fechaStr &&
+                                    Math.abs(m.importe - absImporte) < 0.005 &&
+                                    m.tipo === tipo &&
+                                    m.concepto === finalConcepto
+                                );
+                                if (!existe) {
+                                    movimientos.push({
+                                        id: Date.now() + Math.random(),
+                                        tipo,
+                                        fecha: fechaStr,
+                                        categoria,
+                                        importe: absImporte,
+                                        concepto: finalConcepto
+                                    });
+                                    totalImportados++;
+                                }
+                            }
+                        });
+                    });
+                } catch (err) {
+                    console.error("Error leyendo archivo:", file.name, err);
+                }
+            }
+
+            guardarDatos();
+            actualizarOpcionesPeriodo();
+            actualizarSelectoresComparativa();
+            actualizarVista();
+
+            const anios = obtenerAniosDisponibles();
+            const rangoTxt = anios.length > 0 ? ` (${anios[anios.length - 1]} – ${anios[0]})` : '';
+            if (estadoEl) estadoEl.textContent = "Admite uno o varios archivos a la vez";
+            mostrarToast(`✅ ${totalImportados} movimientos nuevos importados${rangoTxt}.`);
+            cambiarTab('resumen');
+            event.target.value = '';
+        }
+
+        function obtenerMesesDisponibles() {
+            const set = new Set();
+            movimientos.forEach(m => { if (m.fecha && m.fecha.length >= 7) set.add(m.fecha.substring(0, 7)); });
+            return Array.from(set).sort().reverse();
+        }
+
+        function obtenerAniosDisponibles() {
+            const set = new Set();
+            movimientos.forEach(m => { if (m.fecha && m.fecha.length >= 4) set.add(m.fecha.substring(0, 4)); });
+            return Array.from(set).sort().reverse();
+        }
+
+        function formatearNombreMes(ym) {
+            const [y, m] = ym.split('-');
+            const nombre = new Date(y, m - 1).toLocaleDateString('es-ES', { month: 'short', year: 'numeric' });
+            return nombre.charAt(0).toUpperCase() + nombre.slice(1);
+        }
+
+        function actualizarOpcionesPeriodo() {
+            const modo = document.getElementById('modoPeriodo').value;
+            const select = document.getElementById('filtroPeriodo');
+            const valorPrevio = select.value;
+
+            if (modo === 'TODOS') {
+                select.classList.add('hidden');
+                return;
+            }
+
+            select.classList.remove('hidden');
+            select.innerHTML = '';
+
+            if (modo === 'ANIO') {
+                const anios = obtenerAniosDisponibles();
+                anios.forEach(a => {
+                    const opt = document.createElement('option');
+                    opt.value = a;
+                    opt.className = "text-slate-800";
+                    opt.textContent = `Año ${a}`;
+                    select.appendChild(opt);
+                });
+                if (anios.includes(valorPrevio)) select.value = valorPrevio;
+            } else if (modo === 'MES') {
+                const meses = obtenerMesesDisponibles();
+                meses.forEach(m => {
+                    const opt = document.createElement('option');
+                    opt.value = m;
+                    opt.className = "text-slate-800";
+                    opt.textContent = formatearNombreMes(m);
+                    select.appendChild(opt);
+                });
+                if (meses.includes(valorPrevio)) select.value = valorPrevio;
+            }
+        }
+
+        function filtrarMovimientosPorPeriodoActual() {
+            const modo = document.getElementById('modoPeriodo').value;
+            const periodo = document.getElementById('filtroPeriodo').value;
+            const badge = document.getElementById('etiquetaPeriodoActual');
+
+            if (modo === 'TODOS' || !periodo) {
+                const anios = obtenerAniosDisponibles();
+                badge.textContent = anios.length > 0 ? `${anios[anios.length - 1]} – ${anios[0]}` : 'Historial Completo';
+                return movimientos;
+            }
+            if (modo === 'ANIO') {
+                badge.textContent = `Año ${periodo}`;
+                return movimientos.filter(m => m.fecha && m.fecha.startsWith(periodo));
+            }
+            if (modo === 'MES') {
+                badge.textContent = formatearNombreMes(periodo);
+                return movimientos.filter(m => m.fecha && m.fecha.startsWith(periodo));
+            }
+            return movimientos;
+        }
+
+        function formatearEuros(num) {
+            return num.toLocaleString('es-ES', { style: 'currency', currency: 'EUR' });
+        }
+
+        function cambiarModoDesglose(nuevoModo) {
+            modoDesglose = nuevoModo;
+            const botones = { 'NETO': 'btnDesgNeto', 'GASTOS': 'btnDesgGastos', 'INGRESOS': 'btnDesgIngresos' };
+            Object.entries(botones).forEach(([k, id]) => {
+                const el = document.getElementById(id);
+                el.className = k === nuevoModo
+                    ? "px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-sky-700 dark:text-sky-300 shadow-sm"
+                    : "px-2.5 py-1 rounded-lg text-slate-500 dark:text-slate-400";
+            });
+            actualizarVista();
+        }
+
+        function toggleAcordeonCategoria(catKey) {
+            const panel = document.getElementById(`acc-panel-${catKey}`);
+            const chev = document.getElementById(`acc-chev-${catKey}`);
+            if (!panel) return;
+
+            if (categoriasAbiertas.has(catKey)) {
+                categoriasAbiertas.delete(catKey);
+                panel.classList.add('hidden');
+                if (chev) chev.classList.remove('rotated');
+            } else {
+                categoriasAbiertas.add(catKey);
+                if (!panel.dataset.loaded) {
+                    panel.innerHTML = construirHTMLInteriorAcordeon(catKey);
+                    panel.dataset.loaded = "1";
+                }
+                panel.classList.remove('hidden');
+                if (chev) chev.classList.add('rotated');
+            }
+        }
+
+        function construirHTMLInteriorAcordeon(catKey) {
+            const data = cacheDesgloseActual[catKey];
+            if (!data) return '';
+            const { d, itemsMostrar } = data;
+            const opcionesBase = categoriasLista.map(c => `<option value="${escapeHTML(c)}">${escapeHTML(c)}</option>`).join('');
+
+            const itemsHTML = itemsMostrar.slice(0, 120).map(m => {
+                const esIng = m.tipo === 'ingreso';
+                return `
+                    <div class="flex flex-col gap-1.5 py-2 border-b border-slate-100 dark:border-slate-800 last:border-0">
+                        <div class="flex justify-between items-start gap-2">
+                            <div class="min-w-0 flex-1">
+                                <p class="text-[11px] font-semibold text-slate-700 dark:text-slate-200 leading-snug break-words">${escapeHTML(m.concepto)}</p>
+                                <p class="text-[10px] text-slate-400">${m.fecha}</p>
+                            </div>
+                            <span class="text-xs font-extrabold whitespace-nowrap ${esIng ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}">
+                                ${esIng ? '+' : '−'}${formatearEuros(m.importe)}
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <select onchange="cambiarCategoriaMovimiento(${m.id}, this.value)" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 rounded-lg px-2 py-0.5 text-[10px] font-medium max-w-[82%] truncate">
+                                <option value="${escapeHTML(m.categoria)}" selected>✓ ${escapeHTML(m.categoria)}</option>
+                                ${opcionesBase}
+                            </select>
+                            <button onclick="eliminarMovimiento(${m.id})" class="text-slate-300 hover:text-rose-500 text-[11px] font-bold px-1.5">✕</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            const extraNote = itemsMostrar.length > 120
+                ? `<p class="text-[10px] text-center text-slate-400 pt-2">Mostrando 120 de ${itemsMostrar.length} apuntes (filtra por año o mes para ver el resto).</p>`
+                : '';
+
+            return `
+                <div class="grid grid-cols-3 gap-2 mb-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/70 text-center">
+                    <div>
+                        <p class="text-[9px] uppercase font-bold text-slate-400">Suma (+)</p>
+                        <p class="text-[11px] font-extrabold text-emerald-600 dark:text-emerald-400">+${formatearEuros(d.suma)}</p>
+                    </div>
+                    <div>
+                        <p class="text-[9px] uppercase font-bold text-slate-400">Resta (−)</p>
+                        <p class="text-[11px] font-extrabold text-rose-600 dark:text-rose-400">−${formatearEuros(d.resta)}</p>
+                    </div>
+                    <div>
+                        <p class="text-[9px] uppercase font-bold text-slate-400">Neto</p>
+                        <p class="text-[11px] font-extrabold text-slate-800 dark:text-white">${d.neto > 0 ? '+' : ''}${formatearEuros(d.neto)}</p>
+                    </div>
+                </div>
+                <div class="max-h-72 overflow-y-auto pr-1">
+                    ${itemsHTML}
+                    ${extraNote}
+                </div>
+            `;
+        }
+
+        function calcularMetricasPeriodo(lista) {
+            let ingresosTotales = 0;
+            let gastosConsumoBruto = 0;
+            let reembolsosConsumo = 0;
+            let inversionAportada = 0;
+            let inversionRescatada = 0;
+            let salidasTotales = 0;
+            let ingresosSinTransferencias = 0;
+
+            const porCategoria = {};
+
+            for (let i = 0; i < lista.length; i++) {
+                const m = lista[i];
+                const cat = m.categoria;
+                let entry = porCategoria[cat];
+                if (!entry) {
+                    entry = porCategoria[cat] = { suma: 0, resta: 0, neto: 0, items: [] };
+                }
+                entry.items.push(m);
+
+                const esInv = esCategoriaInversion(cat);
+                const esTransf = esCategoriaTransferencia(cat);
+
+                if (m.tipo === 'ingreso') {
+                    entry.suma += m.importe;
+                    entry.neto += m.importe;
+                    ingresosTotales += m.importe;
+                    if (!esTransf) ingresosSinTransferencias += m.importe;
+
+                    if (esInv) {
+                        inversionRescatada += m.importe;
+                    } else if (!esTransf && !['Nómina / Salario', 'Indemnizaciones y Seguros', 'Otros Ingresos'].includes(cat)) {
+                        reembolsosConsumo += m.importe;
+                    }
+                } else {
+                    entry.resta += m.importe;
+                    entry.neto -= m.importe;
+                    salidasTotales += m.importe;
+
+                    if (esInv) {
+                        inversionAportada += m.importe;
+                    } else if (!esTransf) {
+                        gastosConsumoBruto += m.importe;
+                    }
+                }
+            }
+
+            const gastoConsumoNeto = Math.max(0, gastosConsumoBruto - reembolsosConsumo);
+            const inversionNeta = inversionAportada - inversionRescatada;
+            const balanceCaja = ingresosTotales - salidasTotales;
+            const ingresosPuros = Math.max(0, ingresosSinTransferencias - reembolsosConsumo);
+            const tasaAhorro = ingresosPuros > 0 ? ((ingresosPuros - gastoConsumoNeto) / ingresosPuros) * 100 : 0;
+
+            return {
+                ingresosTotales,
+                ingresosPuros,
+                salidasTotales,
+                gastosConsumoBruto,
+                reembolsosConsumo,
+                gastoConsumoNeto,
+                inversionAportada,
+                inversionNeta,
+                balanceCaja,
+                tasaAhorro,
+                porCategoria
+            };
+        }
+
+        function actualizarVista() {
+            const movPeriodo = filtrarMovimientosPorPeriodoActual();
+            const stats = calcularMetricasPeriodo(movPeriodo);
+
+            document.getElementById('totalIngresos').textContent = formatearEuros(stats.ingresosPuros > 0 ? stats.ingresosPuros : stats.ingresosTotales);
+            document.getElementById('totalGastos').textContent = formatearEuros(stats.gastoConsumoNeto);
+            document.getElementById('totalInversion').textContent = formatearEuros(stats.inversionAportada);
+
+            const elBalance = document.getElementById('balanceNeto');
+            elBalance.textContent = formatearEuros(stats.balanceCaja);
+            elBalance.className = `text-3xl font-black tracking-tight mt-0.5 ${stats.balanceCaja >= 0 ? 'text-white' : 'text-rose-300'}`;
+
+            const elAhorro = document.getElementById('tasaAhorroBadge');
+            elAhorro.textContent = `Ahorro + Inv.: ${stats.tasaAhorro.toFixed(1)}%`;
+            elAhorro.className = `text-[11px] font-extrabold mt-1 ${stats.tasaAhorro >= 20 ? 'text-emerald-300' : (stats.tasaAhorro >= 0 ? 'text-amber-300' : 'text-rose-300')}`;
+
+            const modoPer = document.getElementById('modoPeriodo').value;
+            const valPer = document.getElementById('filtroPeriodo').value;
+            const hoy = new Date();
+            let diasPeriodo = 30;
+
+            if (modoPer === 'MES' && valPer) {
+                const [yStr, mStr] = valPer.split('-');
+                const y = parseInt(yStr, 10), m = parseInt(mStr, 10);
+                const diasMes = new Date(y, m, 0).getDate();
+                if (y === hoy.getFullYear() && m === (hoy.getMonth() + 1)) {
+                    let maxDiaMov = hoy.getDate();
+                    movPeriodo.forEach(mov => {
+                        const d = parseInt(mov.fecha.slice(8, 10), 10);
+                        if (!isNaN(d) && d > maxDiaMov) maxDiaMov = d;
+                    });
+                    diasPeriodo = Math.max(1, Math.min(diasMes, maxDiaMov));
+                } else {
+                    diasPeriodo = diasMes;
+                }
+            } else if (modoPer === 'ANIO' && valPer) {
+                const y = parseInt(valPer, 10);
+                const esBisiesto = (y % 4 === 0 && y % 100 !== 0) || (y % 400 === 0);
+                const diasAnio = esBisiesto ? 366 : 365;
+                if (y === hoy.getFullYear()) {
+                    const inicioAnio = Date.UTC(y, 0, 1);
+                    let finT = Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate());
+                    movPeriodo.forEach(mov => {
+                        const t = Date.parse(mov.fecha);
+                        if (!isNaN(t) && t > finT) finT = t;
+                    });
+                    diasPeriodo = Math.max(1, Math.min(diasAnio, Math.round((finT - inicioAnio) / 86400000) + 1));
+                } else {
+                    diasPeriodo = diasAnio;
+                }
+            } else if (movPeriodo.length >= 1) {
+                let minT = Infinity, maxT = -Infinity;
+                for (let i = 0; i < movPeriodo.length; i++) {
+                    const t = Date.parse(movPeriodo[i].fecha);
+                    if (!isNaN(t)) {
+                        if (t < minT) minT = t;
+                        if (t > maxT) maxT = t;
+                    }
+                }
+                if (maxT >= minT && minT !== Infinity) {
+                    diasPeriodo = Math.max(1, Math.round((maxT - minT) / 86400000) + 1);
+                }
+            }
+
+            const ingresosSinInv = stats.ingresosPuros > 0 ? stats.ingresosPuros : Math.max(0, stats.ingresosTotales - stats.inversionAportada);
+            document.getElementById('kpiIngresoDia').textContent = formatearEuros(ingresosSinInv / diasPeriodo);
+            document.getElementById('kpiGastoDia').textContent = formatearEuros(stats.gastoConsumoNeto / diasPeriodo);
+            document.getElementById('kpiInversionDia').textContent = formatearEuros(stats.inversionAportada / diasPeriodo);
+
+            const etiquetaPer = document.getElementById('etiquetaPeriodoActual').textContent;
+            const bG = document.getElementById('badgeDonutGastos');
+            const bI = document.getElementById('badgeDonutIngresos');
+            if (bG) bG.textContent = etiquetaPer;
+            if (bI) bI.textContent = etiquetaPer;
+
+            const datosDonutSalidas = {};
+            const datosDonutEntradas = {};
+            Object.entries(stats.porCategoria)
+                .sort((a, b) => Math.abs(b[1].neto) - Math.abs(a[1].neto))
+                .forEach(([cat, d]) => {
+                    if (d.neto < 0) {
+                        datosDonutSalidas[cat] = Math.round(Math.abs(d.neto) * 100) / 100;
+                    } else if (d.neto > 0) {
+                        datosDonutEntradas[cat] = Math.round(d.neto * 100) / 100;
+                    }
+                });
+
+            renderizarGraficosDonut(datosDonutSalidas, datosDonutEntradas);
+            renderizarGraficoEvolucion();
+            renderizarHitosEspecificos();
+            renderizarDesgloseAcordeones(stats);
+
+            if (tabActual === 'movimientos') {
+                resetHistorialYRender();
+            }
+        }
+
+        function renderizarDesgloseAcordeones(stats) {
+            const cont = document.getElementById('resumenCategorias');
+            cacheDesgloseActual = {};
+
+            let entradas = Object.entries(stats.porCategoria);
+            if (modoDesglose === 'GASTOS') {
+                entradas = entradas.filter(([_, d]) => d.resta > 0).sort((a, b) => b[1].resta - a[1].resta);
+            } else if (modoDesglose === 'INGRESOS') {
+                entradas = entradas.filter(([_, d]) => d.suma > 0).sort((a, b) => b[1].suma - a[1].suma);
+            } else {
+                entradas = entradas.sort((a, b) => Math.abs(b[1].neto) - Math.abs(a[1].neto));
+            }
+
+            if (entradas.length === 0) {
+                cont.innerHTML = `<p class="text-xs text-slate-400 text-center py-8">Sin movimientos en este periodo. Pulsa en <strong>Importar</strong> abajo para subir tus Excel de BBVA.</p>`;
+                return;
+            }
+
+            const totalSalidaNeto = Object.entries(stats.porCategoria).filter(([_, d]) => d.neto < 0).reduce((acc, [_, d]) => acc + Math.abs(d.neto), 0);
+            const totalEntradaNeto = Object.entries(stats.porCategoria).filter(([_, d]) => d.neto > 0).reduce((acc, [_, d]) => acc + d.neto, 0);
+
+            const htmlChunks = entradas.map(([cat, d], idx) => {
+                const catKey = 'cat_' + idx + '_' + cat.replace(/[^a-zA-Z0-9]/g, '');
+                const estaAbierta = categoriasAbiertas.has(catKey);
+
+                const itemsMostrar = d.items
+                    .filter(m => modoDesglose === 'NETO' || (modoDesglose === 'GASTOS' && m.tipo === 'gasto') || (modoDesglose === 'INGRESOS' && m.tipo === 'ingreso'))
+                    .sort((a, b) => (b.fecha > a.fecha ? 1 : -1));
+
+                cacheDesgloseActual[catKey] = { d, itemsMostrar };
+
+                let valorMostrar = d.neto;
+                let pct = 0;
+                if (modoDesglose === 'GASTOS') {
+                    valorMostrar = -d.resta;
+                    pct = stats.salidasTotales > 0 ? (d.resta / stats.salidasTotales) * 100 : 0;
+                } else if (modoDesglose === 'INGRESOS') {
+                    valorMostrar = d.suma;
+                    pct = stats.ingresosTotales > 0 ? (d.suma / stats.ingresosTotales) * 100 : 0;
+                } else {
+                    if (d.neto < 0) pct = totalSalidaNeto > 0 ? (Math.abs(d.neto) / totalSalidaNeto) * 100 : 0;
+                    else pct = totalEntradaNeto > 0 ? (d.neto / totalEntradaNeto) * 100 : 0;
+                }
+
+                const esPositivo = valorMostrar >= 0;
+                const esInv = esCategoriaInversion(cat);
+                const colorBar = colorCategoria(cat, idx);
+                const importeColor = esPositivo
+                    ? 'text-emerald-600 dark:text-emerald-400'
+                    : (esInv ? 'text-indigo-600 dark:text-indigo-400' : 'text-slate-900 dark:text-white');
+
+                let detalleSumaResta = `${d.items.length} mov.`;
+                if (d.suma > 0 && d.resta > 0) {
+                    detalleSumaResta = `${d.items.length} mov. · <span class="text-rose-500">−${formatearEuros(d.resta)}</span> · <span class="text-emerald-600 dark:text-emerald-400">+${formatearEuros(d.suma)}</span>`;
+                }
+
+                const innerLazy = estaAbierta ? construirHTMLInteriorAcordeon(catKey) : '';
+
+                return `
+                    <div class="rounded-2xl border border-slate-200/70 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 overflow-hidden">
+                        <button type="button" onclick="toggleAcordeonCategoria('${catKey}')" class="w-full text-left p-3.5 hover:bg-slate-100/70 dark:hover:bg-slate-800/80">
+                            <div class="flex justify-between items-center gap-2 mb-1.5">
+                                <div class="flex items-center gap-2 min-w-0">
+                                    <span class="w-7 h-7 rounded-xl flex items-center justify-center text-sm shrink-0 bg-white dark:bg-slate-900 shadow-sm border border-slate-100 dark:border-slate-700">${iconoCategoria(cat)}</span>
+                                    <div class="min-w-0">
+                                        <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">${escapeHTML(cat)}</p>
+                                        <p class="text-[10px] text-slate-400 truncate">${detalleSumaResta}</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-2 shrink-0">
+                                    <div class="text-right">
+                                        <p class="text-xs sm:text-sm font-extrabold ${importeColor}">${valorMostrar > 0 ? '+' : ''}${formatearEuros(valorMostrar)}</p>
+                                        <p class="text-[10px] text-slate-400 font-semibold">${Math.min(100, pct).toFixed(1)}%</p>
+                                    </div>
+                                    <svg id="acc-chev-${catKey}" class="chevron w-4 h-4 text-slate-400 ${estaAbierta ? 'rotated' : ''}" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                                </div>
+                            </div>
+                            <div class="w-full bg-slate-200/70 dark:bg-slate-700/60 rounded-full h-1.5 overflow-hidden">
+                                <div class="h-1.5 rounded-full" style="width: ${Math.min(100, pct)}%; background-color: ${colorBar}"></div>
+                            </div>
+                        </button>
+                        <div id="acc-panel-${catKey}" ${estaAbierta ? 'data-loaded="1"' : ''} class="${estaAbierta ? '' : 'hidden'} bg-white dark:bg-slate-900 border-t border-slate-200/60 dark:border-slate-800 px-3.5 py-2.5">
+                            ${innerLazy}
+                        </div>
+                    </div>
+                `;
+            });
+
+            cont.innerHTML = htmlChunks.join('');
+        }
+
+        // ================= HISTORIAL CON PAGINACIÓN LIGERA =================
+        function onBuscarInput() {
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+                resetHistorialYRender();
+            }, 180);
+        }
+
+        function resetHistorialYRender() {
+            limiteHistorial = 60;
+            renderizarHistorialActual();
+        }
+
+        function cargarMasHistorial() {
+            limiteHistorial += 80;
+            renderizarHistorialActual();
+        }
+
+        function renderizarHistorialActual() {
+            const movPeriodo = filtrarMovimientosPorPeriodoActual();
+            const filtroTipo = document.getElementById('filtroTipo').value;
+            const filtroCatHist = document.getElementById('filtroCategoriaHistorial').value;
+            const busqueda = normalizarTexto(document.getElementById('buscador').value);
+
+            const movLista = movPeriodo
+                .filter(m => filtroTipo === 'TODOS' || m.tipo === filtroTipo)
+                .filter(m => filtroCatHist === 'TODAS' || m.categoria === filtroCatHist)
+                .filter(m => !busqueda || normalizarTexto(m.concepto).includes(busqueda) || normalizarTexto(m.categoria).includes(busqueda))
+                .sort((a, b) => (b.fecha > a.fecha ? 1 : -1));
+
+            document.getElementById('contadorHistorial').textContent = `${movLista.length} movimientos encontrados`;
+
+            const cont = document.getElementById('listaMovimientosMobile');
+            const btnMas = document.getElementById('btnCargarMasCont');
+
+            if (movLista.length === 0) {
+                cont.innerHTML = `<div class="bg-white dark:bg-slate-900 rounded-2xl p-8 text-center text-xs text-slate-400 border border-slate-200/70 dark:border-slate-800">No hay movimientos con este filtro.</div>`;
+                btnMas.classList.add('hidden');
+                return;
+            }
+
+            const opcionesBase = categoriasLista.map(c => `<option value="${escapeHTML(c)}">${iconoCategoria(c)} ${escapeHTML(c)}</option>`).join('');
+            const slice = movLista.slice(0, limiteHistorial);
+
+            cont.innerHTML = slice.map(m => {
+                const esIng = m.tipo === 'ingreso';
+                const esInv = esCategoriaInversion(m.categoria);
+                const colorAmt = esIng ? 'text-emerald-600 dark:text-emerald-400' : (esInv ? 'text-indigo-600 dark:text-indigo-400' : 'text-slate-900 dark:text-white');
+                const badgeBg = esIng
+                    ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300'
+                    : (esInv ? 'bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300' : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300');
+
+                return `
+                    <div class="bg-white dark:bg-slate-900 p-3.5 rounded-2xl shadow-sm border border-slate-200/70 dark:border-slate-800 flex flex-col gap-2">
+                        <div class="flex justify-between items-start gap-2">
+                            <div class="min-w-0 flex-1">
+                                <p class="text-xs font-bold text-slate-800 dark:text-slate-100 leading-snug break-words">${escapeHTML(m.concepto)}</p>
+                                <p class="text-[11px] text-slate-400 mt-0.5">${m.fecha}</p>
+                            </div>
+                            <p class="text-sm font-extrabold shrink-0 ${colorAmt}">${esIng ? '+' : '−'}${formatearEuros(m.importe)}</p>
+                        </div>
+                        <div class="flex justify-between items-center pt-2 border-t border-slate-100 dark:border-slate-800 gap-2">
+                            <select onchange="cambiarCategoriaMovimiento(${m.id}, this.value)" class="${badgeBg} rounded-xl px-2.5 py-1 text-[11px] font-semibold focus:outline-none max-w-[82%] truncate">
+                                <option value="${escapeHTML(m.categoria)}" selected>${iconoCategoria(m.categoria)} ${escapeHTML(m.categoria)}</option>
+                                ${opcionesBase}
+                            </select>
+                            <button onclick="eliminarMovimiento(${m.id})" class="text-slate-300 hover:text-rose-500 text-xs font-bold px-2 py-0.5">✕</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            if (movLista.length > limiteHistorial) {
+                btnMas.classList.remove('hidden');
+                btnMas.querySelector('button').textContent = `Cargar más (mostrando ${slice.length} de ${movLista.length})`;
+            } else {
+                btnMas.classList.add('hidden');
+            }
+        }
+
+        // ================= GRÁFICOS CHART.JS =================
+        function getChartTextColor() {
+            return document.documentElement.classList.contains('dark') ? '#94a3b8' : '#64748b';
+        }
+        function getChartGridColor() {
+            return document.documentElement.classList.contains('dark') ? 'rgba(148,163,184,0.12)' : 'rgba(15,23,42,0.06)';
+        }
+
+        function renderizarGraficosDonut(datosSalidas, datosEntradas) {
+            if (chartGastosInstance) { chartGastosInstance.destroy(); chartGastosInstance = null; }
+            if (chartIngresosInstance) { chartIngresosInstance.destroy(); chartIngresosInstance = null; }
+
+            const wrapG = document.getElementById('wrapGraficoGastos');
+            const wrapI = document.getElementById('wrapGraficoIngresos');
+
+            const borderCol = document.documentElement.classList.contains('dark') ? '#0f172a' : '#ffffff';
+            const legendColor = getChartTextColor();
+
+            const labelsG = Object.keys(datosSalidas);
+            const valsG = Object.values(datosSalidas);
+            const sumG = valsG.reduce((a, b) => a + b, 0);
+
+            if (labelsG.length === 0) {
+                wrapG.innerHTML = `<p class="text-xs text-slate-400 text-center px-4">Sin gastos ni inversiones en este periodo</p>`;
+            } else {
+                wrapG.innerHTML = `<canvas id="graficoGastos"></canvas>`;
+                const ctxG = document.getElementById('graficoGastos').getContext('2d');
+                chartGastosInstance = new Chart(ctxG, {
+                    type: 'doughnut',
+                    data: {
+                        labels: labelsG,
+                        datasets: [{
+                            data: valsG,
+                            backgroundColor: labelsG.map((c, i) => colorCategoria(c, i)),
+                            borderWidth: 2,
+                            borderColor: borderCol
+                        }]
+                    },
+                    options: {
+                        animation: { duration: 220 },
+                        cutout: '62%',
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { position: 'bottom', labels: { color: legendColor, boxWidth: 8, padding: 8, usePointStyle: true, font: { size: 10 } } },
+                            tooltip: {
+                                callbacks: {
+                                    label: function(ctx) {
+                                        const v = ctx.parsed || 0;
+                                        const p = sumG > 0 ? ((v / sumG) * 100).toFixed(1) : '0.0';
+                                        return ` ${ctx.label}: ${formatearEuros(v)} (${p}%)`;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+            const labelsI = Object.keys(datosEntradas);
+            const valsI = Object.values(datosEntradas);
+            const sumI = valsI.reduce((a, b) => a + b, 0);
+
+            if (labelsI.length === 0) {
+                wrapI.innerHTML = `<p class="text-xs text-slate-400 text-center px-4">Sin ingresos en este periodo</p>`;
+            } else {
+                wrapI.innerHTML = `<canvas id="graficoIngresos"></canvas>`;
+                const ctxI = document.getElementById('graficoIngresos').getContext('2d');
+                chartIngresosInstance = new Chart(ctxI, {
+                    type: 'doughnut',
+                    data: {
+                        labels: labelsI,
+                        datasets: [{
+                            data: valsI,
+                            backgroundColor: labelsI.map((c, i) => colorCategoria(c, i)),
+                            borderWidth: 2,
+                            borderColor: borderCol
+                        }]
+                    },
+                    options: {
+                        animation: { duration: 220 },
+                        cutout: '62%',
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { position: 'bottom', labels: { color: legendColor, boxWidth: 8, padding: 8, usePointStyle: true, font: { size: 10 } } },
+                            tooltip: {
+                                callbacks: {
+                                    label: function(ctx) {
+                                        const v = ctx.parsed || 0;
+                                        const p = sumI > 0 ? ((v / sumI) * 100).toFixed(1) : '0.0';
+                                        return ` ${ctx.label}: ${formatearEuros(v)} (${p}%)`;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+        }
+
+        function calcularRegresionLineal(valores) {
+            const n = valores.length;
+            if (n < 2) return [...valores];
+            let sumX = 0, sumY = 0, sumXY = 0, sumXX = 0;
+            for (let i = 0; i < n; i++) {
+                sumX += i;
+                sumY += valores[i];
+                sumXY += i * valores[i];
+                sumXX += i * i;
+            }
+            const denom = (n * sumXX - sumX * sumX);
+            if (denom === 0) return [...valores];
+            const m = (n * sumXY - sumX * sumY) / denom;
+            const b = (sumY - m * sumX) / n;
+            return valores.map((_, i) => Number((m * i + b).toFixed(2)));
+        }
+
+        function renderizarGraficoEvolucion() {
+            const ctx = document.getElementById('graficoEvolucion').getContext('2d');
+            if (chartEvolucionInstance) chartEvolucionInstance.destroy();
+
+            const modo = document.getElementById('modoPeriodo').value;
+            const periodo = document.getElementById('filtroPeriodo').value;
+            const modoLinea = (document.getElementById('modoLineaTendencia') && document.getElementById('modoLineaTendencia').value) || 'NOMINA_TEND';
+            const sub = document.getElementById('subtituloEvolucion');
+
+            let buckets = [];
+            if (modo === 'TODOS') {
+                sub.textContent = "Comparativa anual + línea de tendencia suave";
+                buckets = obtenerAniosDisponibles().reverse().map(a => ({ key: a, label: a }));
+            } else if (modo === 'ANIO' && periodo) {
+                sub.textContent = `Evolución mensual ${periodo} + línea de tendencia suave`;
+                const mesesCortos = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'];
+                buckets = mesesCortos.map((m, i) => ({ key: `${periodo}-${String(i + 1).padStart(2, '0')}`, label: m }));
+            } else {
+                sub.textContent = "Últimos 6 meses + línea de tendencia suave";
+                buckets = obtenerMesesDisponibles().slice(0, 6).reverse().map(m => ({ key: m, label: formatearNombreMes(m) }));
+            }
+
+            const serieIng = [], serieNomina = [], serieGas = [], serieInv = [];
+            buckets.forEach(b => {
+                const subMovs = movimientos.filter(m => m.fecha && m.fecha.startsWith(b.key));
+                const st = calcularMetricasPeriodo(subMovs);
+                const nomina = subMovs
+                    .filter(m => m.tipo === 'ingreso' && m.categoria === 'Nómina / Salario')
+                    .reduce((acc, m) => acc + m.importe, 0);
+                serieIng.push(Number(st.ingresosPuros.toFixed(2)));
+                serieNomina.push(Number(nomina.toFixed(2)));
+                serieGas.push(Number(st.gastoConsumoNeto.toFixed(2)));
+                serieInv.push(Number(st.inversionAportada.toFixed(2)));
+            });
+
+            let lineaData = calcularRegresionLineal(serieNomina);
+            let lineaLabel = 'Tendencia Nómina';
+            let lineaColor = 'rgba(16, 185, 129, 0.72)';
+
+            if (modoLinea === 'GASTO_TEND') {
+                lineaData = calcularRegresionLineal(serieGas);
+                lineaLabel = 'Tendencia Gastos';
+                lineaColor = 'rgba(244, 63, 94, 0.72)';
+            } else if (modoLinea === 'INV_TEND') {
+                lineaData = calcularRegresionLineal(serieInv);
+                lineaLabel = 'Tendencia Inversiones';
+                lineaColor = 'rgba(99, 102, 241, 0.75)';
+            }
+
+            chartEvolucionInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: buckets.map(b => b.label),
+                    datasets: [
+                        {
+                            type: 'line',
+                            label: lineaLabel,
+                            data: lineaData,
+                            borderColor: lineaColor,
+                            backgroundColor: 'transparent',
+                            borderWidth: 1.8,
+                            pointRadius: 0,
+                            pointHoverRadius: 4,
+                            pointHitRadius: 10,
+                            tension: 0.35,
+                            borderDash: [6, 5],
+                            fill: false,
+                            order: 0
+                        },
+                        { label: 'Ingresos', data: serieIng, backgroundColor: '#10b981', borderRadius: 5, order: 1 },
+                        { label: 'Gasto Neto', data: serieGas, backgroundColor: '#f43f5e', borderRadius: 5, order: 2 },
+                        { label: 'Inversión', data: serieInv, backgroundColor: '#6366f1', borderRadius: 5, order: 3 }
+                    ]
+                },
+                options: {
+                    animation: { duration: 250 },
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
+                    scales: {
+                        x: { grid: { display: false }, ticks: { color: getChartTextColor(), font: { size: 10 } } },
+                        y: { grid: { color: getChartGridColor() }, ticks: { color: getChartTextColor(), font: { size: 10 } } }
+                    },
+                    plugins: {
+                        legend: { position: 'bottom', labels: { color: getChartTextColor(), boxWidth: 9, usePointStyle: true, font: { size: 10 } } },
+                        tooltip: {
+                            callbacks: {
+                                label: function(ctx) {
+                                    return ` ${ctx.dataset.label}: ${formatearEuros(ctx.parsed.y || 0)}`;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        // ================= COMPARATIVA =================
+        function actualizarSelectoresComparativa() {
+            const tipo = document.getElementById('compTipoPeriodo').value;
+            const selA = document.getElementById('compPeriodoA');
+            const selB = document.getElementById('compPeriodoB');
+
+            const lista = tipo === 'MES' ? obtenerMesesDisponibles() : obtenerAniosDisponibles();
+            const prevA = selA.value;
+            const prevB = selB.value;
+
+            const opts = lista.map(item => `<option value="${item}">${tipo === 'MES' ? formatearNombreMes(item) : `Año ${item}`}</option>`).join('');
+            selA.innerHTML = opts;
+            selB.innerHTML = opts;
+
+            if (lista.includes(prevA) && lista.includes(prevB)) {
+                selA.value = prevA;
+                selB.value = prevB;
+            } else if (lista.length >= 2) {
+                selB.value = lista[0];
+                selA.value = lista[1];
+            } else if (lista.length === 1) {
+                selB.value = lista[0];
+                selA.value = lista[0];
+            }
+        }
+
+        function badgeVariacionBrutoYPct(valA, valB, invertirColor = false) {
+            const diff = valB - valA;
+            const signoDiff = diff > 0 ? '+' : (diff < 0 ? '−' : '');
+            const diffStr = `${signoDiff}${formatearEuros(Math.abs(diff))}`;
+
+            let pctStr = '0,0%';
+            if (valA === 0 && valB === 0) pctStr = '0,0%';
+            else if (valA === 0) pctStr = 'Nuevo (+100%)';
+            else {
+                const pct = (diff / Math.abs(valA)) * 100;
+                pctStr = `${pct > 0 ? '+' : ''}${pct.toFixed(1)}%`;
+            }
+
+            let textColor = 'text-slate-500 dark:text-slate-400';
+            let pillBg = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+
+            if (diff > 0) {
+                textColor = invertirColor ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-600 dark:text-emerald-400';
+                pillBg = invertirColor
+                    ? 'bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300'
+                    : 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300';
+            } else if (diff < 0) {
+                textColor = invertirColor ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400';
+                pillBg = invertirColor
+                    ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300'
+                    : 'bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300';
+            }
+
+            return { diffStr, pctStr, textColor, pillBg };
+        }
+
+        function calcularComparativa() {
+            const perA = document.getElementById('compPeriodoA').value;
+            const perB = document.getElementById('compPeriodoB').value;
+            const tipo = document.getElementById('compTipoPeriodo').value;
+            const contGlobal = document.getElementById('compResultadosGlobales');
+            const contCat = document.getElementById('compResultadosCategorias');
+
+            if (!perA || !perB) {
+                contGlobal.innerHTML = `<p class="text-xs text-slate-400 col-span-2 text-center py-4">Sube tus movimientos primero para comparar periodos.</p>`;
+                contCat.innerHTML = '';
+                return;
+            }
+
+            const stA = calcularMetricasPeriodo(movimientos.filter(m => m.fecha && m.fecha.startsWith(perA)));
+            const stB = calcularMetricasPeriodo(movimientos.filter(m => m.fecha && m.fecha.startsWith(perB)));
+
+            const tarjetas = [
+                { titulo: "Ingresos", vA: stA.ingresosPuros, vB: stB.ingresosPuros, invertir: false, bg: "bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-200/70 dark:border-emerald-900", titleCol: "text-emerald-800 dark:text-emerald-300" },
+                { titulo: "Gasto Consumo", vA: stA.gastoConsumoNeto, vB: stB.gastoConsumoNeto, invertir: true, bg: "bg-rose-50/70 dark:bg-rose-950/30 border-rose-200/70 dark:border-rose-900", titleCol: "text-rose-800 dark:text-rose-300" },
+                { titulo: "Inversión", vA: stA.inversionAportada, vB: stB.inversionAportada, invertir: false, bg: "bg-indigo-50/70 dark:bg-indigo-950/30 border-indigo-200/70 dark:border-indigo-900", titleCol: "text-indigo-800 dark:text-indigo-300" },
+                { titulo: "Balance Neto", vA: stA.balanceCaja, vB: stB.balanceCaja, invertir: false, bg: "bg-sky-50/70 dark:bg-sky-950/30 border-sky-200/70 dark:border-sky-900", titleCol: "text-sky-800 dark:text-sky-300" }
+            ];
+
+            contGlobal.innerHTML = tarjetas.map(t => {
+                const v = badgeVariacionBrutoYPct(t.vA, t.vB, t.invertir);
+                return `
+                    <div class="p-3 rounded-2xl border ${t.bg}">
+                        <p class="text-[10px] font-bold uppercase ${t.titleCol}">${t.titulo}</p>
+                        <p class="text-sm sm:text-base font-black text-slate-900 dark:text-white mt-0.5">${formatearEuros(t.vB)}</p>
+                        <p class="text-[10px] text-slate-500 dark:text-slate-400">Antes: ${formatearEuros(t.vA)}</p>
+                        <div class="mt-2 flex flex-wrap items-center gap-1.5">
+                            <span class="text-xs font-extrabold ${v.textColor}">${v.diffStr}</span>
+                            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md ${v.pillBg}">${v.pctStr}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            const ctx = document.getElementById('graficoComparativa').getContext('2d');
+            if (chartComparativaInstance) chartComparativaInstance.destroy();
+            const labelA = tipo === 'MES' ? formatearNombreMes(perA) : `Año ${perA}`;
+            const labelB = tipo === 'MES' ? formatearNombreMes(perB) : `Año ${perB}`;
+
+            chartComparativaInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Ingresos', 'Gasto Neto', 'Inversión'],
+                    datasets: [
+                        { label: labelA, data: [stA.ingresosPuros, stA.gastoConsumoNeto, stA.inversionAportada], backgroundColor: '#94a3b8', borderRadius: 6 },
+                        { label: labelB, data: [stB.ingresosPuros, stB.gastoConsumoNeto, stB.inversionAportada], backgroundColor: '#7c3aed', borderRadius: 6 }
+                    ]
+                },
+                options: {
+                    animation: { duration: 250 },
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { grid: { display: false }, ticks: { color: getChartTextColor(), font: { size: 11, weight: 'bold' } } },
+                        y: { grid: { color: getChartGridColor() }, ticks: { color: getChartTextColor(), font: { size: 10 } } }
+                    },
+                    plugins: { legend: { position: 'bottom', labels: { color: getChartTextColor(), boxWidth: 10, usePointStyle: true, font: { size: 10 } } } }
+                }
+            });
+
+            const todasCats = new Set([...Object.keys(stA.porCategoria), ...Object.keys(stB.porCategoria)]);
+            if (todasCats.size === 0) {
+                contCat.innerHTML = `<p class="text-xs text-slate-400 text-center py-4">Sin datos en los periodos seleccionados.</p>`;
+                return;
+            }
+
+            const listaOrdenada = Array.from(todasCats)
+                .map(cat => {
+                    const dA = stA.porCategoria[cat] || { suma: 0, resta: 0, neto: 0 };
+                    const dB = stB.porCategoria[cat] || { suma: 0, resta: 0, neto: 0 };
+                    const esCatIngreso = (dA.neto + dB.neto) > 0;
+                    const valA = esCatIngreso ? dA.neto : Math.abs(Math.min(0, dA.neto));
+                    const valB = esCatIngreso ? dB.neto : Math.abs(Math.min(0, dB.neto));
+                    return { cat, esCatIngreso, valA, valB, absDiff: Math.abs(valB - valA) };
+                })
+                .sort((a, b) => b.absDiff - a.absDiff);
+
+            contCat.innerHTML = listaOrdenada.map(item => {
+                const esInv = esCategoriaInversion(item.cat);
+                const invertir = !item.esCatIngreso && !esInv;
+                const v = badgeVariacionBrutoYPct(item.valA, item.valB, invertir);
+
+                return `
+                    <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-800 flex justify-between items-center gap-3">
+                        <div class="flex items-center gap-2.5 min-w-0 flex-1">
+                            <span class="w-8 h-8 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-700 flex items-center justify-center text-sm shrink-0">${iconoCategoria(item.cat)}</span>
+                            <div class="min-w-0">
+                                <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">${escapeHTML(item.cat)}</p>
+                                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+                                    ${formatearEuros(item.valA)} <span class="mx-0.5">→</span> <strong class="text-slate-800 dark:text-white">${formatearEuros(item.valB)}</strong>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="text-right shrink-0 flex flex-col items-end gap-1">
+                            <span class="text-xs sm:text-sm font-black ${v.textColor} whitespace-nowrap">${v.diffStr}</span>
+                            <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-lg ${v.pillBg} whitespace-nowrap">${v.pctStr}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // ================= EXPORTACIÓN Y BACKUP =================
+        function descargarHTMLApp() {
+            try {
+                // Clonar el documento actual y limpiar contenedores dinámicos antes de serializar
+                const clone = document.documentElement.cloneNode(true);
+                const clearIds = [
+                    'toastContainer', 'contenedorHitosEspecificos', 'resumenCategorias',
+                    'compResultadosGlobales', 'compResultadosCategorias', 'listaMovimientosMobile',
+                    'listaReglasPropias', 'contadorHistorial'
+                ];
+                clearIds.forEach(id => {
+                    const el = clone.querySelector('#' + id);
+                    if (el) el.innerHTML = '';
+                });
+                const manifestEl = clone.querySelector('#pwaManifestLink');
+                if (manifestEl) manifestEl.setAttribute('href', '');
+
+                const fullHtml = '<!DOCTYPE html>\n' + clone.outerHTML;
+                const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'finanzas-fran.html';
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                setTimeout(() => URL.revokeObjectURL(url), 2000);
+                mostrarToast("🌐 Archivo finanzas-fran.html descargado.");
+            } catch (err) {
+                console.error(err);
+                alert("No se pudo generar la descarga del HTML desde este visor.");
+            }
+        }
+
+        function exportarExcelClasificado() {
+            if (movimientos.length === 0) {
+                alert("No hay movimientos para exportar.");
+                return;
+            }
+            const rows = movimientos
+                .slice()
+                .sort((a, b) => (b.fecha > a.fecha ? 1 : -1))
+                .map(m => ({
+                    Fecha: m.fecha,
+                    Concepto: m.concepto,
+                    Categoría: m.categoria,
+                    Tipo: m.tipo === 'ingreso' ? 'Ingreso' : 'Gasto',
+                    Importe: m.tipo === 'ingreso' ? m.importe : -m.importe
+                }));
+            const ws = XLSX.utils.json_to_sheet(rows);
+            const wb = XLSX.utils.book_new();
+            XLSX.utils.book_append_sheet(wb, ws, "Movimientos Clasificados");
+            XLSX.writeFile(wb, `finanzas_fran_clasificado_${new Date().toISOString().slice(0,10)}.xlsx`);
+            mostrarToast("📊 Archivo Excel clasificado descargado.");
+        }
+
+        function exportarJSON() {
+            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify({ movimientos, categoriasLista, reglasPropias, configHitos }));
+            const dlAnchor = document.createElement('a');
+            dlAnchor.setAttribute("href", dataStr);
+            dlAnchor.setAttribute("download", `finanzas_fran_backup_${new Date().toISOString().slice(0,10)}.json`);
+            document.body.appendChild(dlAnchor);
+            dlAnchor.click();
+            dlAnchor.remove();
+            mostrarToast("💾 Copia de seguridad descargada.");
+        }
+
+        function importarJSON(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const data = JSON.parse(e.target.result);
+                    if (data.movimientos) movimientos = data.movimientos;
+                    if (data.categoriasLista) categoriasLista = data.categoriasLista;
+                    if (data.reglasPropias) reglasPropias = data.reglasPropias;
+                    if (data.configHitos) configHitos = data.configHitos;
+                    guardarDatos();
+                    actualizarSelectCategorias();
+                    actualizarOpcionesPeriodo();
+                    actualizarSelectoresComparativa();
+                    renderizarReglasPropias();
+                    actualizarVista();
+                    mostrarToast("📂 Copia de seguridad restaurada.");
+                } catch (err) {
+                    alert("El archivo JSON no es válido.");
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function borrarTodo() {
+            if (confirm("¿Seguro que quieres borrar todos los movimientos guardados?")) {
+                movimientos = [];
+                guardarDatos();
+                actualizarOpcionesPeriodo();
+                actualizarSelectoresComparativa();
+                actualizarVista();
+                mostrarToast("🗑️ Datos borrados.");
+            }
+        }
+    
+        // ================= HITOS ESPECÍFICOS: PRÉSTAMO PAPÁ Y CASA QUART =================
+        function toggleEditorHitos() {
+            const panel = document.getElementById('panelEditarHitos');
+            const isHidden = panel.classList.toggle('hidden');
+            if (!isHidden) {
+                document.getElementById('editTotalPapa').value = configHitos.papaTotal;
+                document.getElementById('editPrevioPapa').value = configHitos.papaPrevio;
+                document.getElementById('editTotalQuart').value = configHitos.quartTotal;
+                document.getElementById('editPrevioQuart').value = configHitos.quartPrevio;
+            }
+        }
+
+        function guardarConfigHitos() {
+            const pTot = parseFloat(document.getElementById('editTotalPapa').value);
+            const pPre = parseFloat(document.getElementById('editPrevioPapa').value);
+            const qTot = parseFloat(document.getElementById('editTotalQuart').value);
+            const qPre = parseFloat(document.getElementById('editPrevioQuart').value);
+
+            if (!isNaN(pTot) && pTot > 0) configHitos.papaTotal = pTot;
+            if (!isNaN(pPre) && pPre >= 0) configHitos.papaPrevio = pPre;
+            if (!isNaN(qTot) && qTot > 0) configHitos.quartTotal = qTot;
+            if (!isNaN(qPre) && qPre >= 0) configHitos.quartPrevio = qPre;
+
+            guardarDatos();
+            document.getElementById('panelEditarHitos').classList.add('hidden');
+            renderizarHitosEspecificos();
+            mostrarToast("✅ Cifras de hitos actualizadas.");
+        }
+
+        function resetearHitosDefecto() {
+            configHitos = { ...HITOS_DEFAULT };
+            guardarDatos();
+            document.getElementById('editTotalPapa').value = configHitos.papaTotal;
+            document.getElementById('editPrevioPapa').value = configHitos.papaPrevio;
+            document.getElementById('editTotalQuart').value = configHitos.quartTotal;
+            document.getElementById('editPrevioQuart').value = configHitos.quartPrevio;
+            renderizarHitosEspecificos();
+            mostrarToast("🔄 Cifras restauradas.");
+        }
+
+        function renderizarHitosEspecificos() {
+            const cont = document.getElementById('contenedorHitosEspecificos');
+            if (!cont) return;
+
+            // Calcular siempre sobre TODO el histórico de movimientos (independiente del filtro de mes/año superior)
+            let pagadoBBVAPapa = 0;
+            let countPapa = 0;
+            let cuotaMediaPapa = 0;
+
+            let pagadoBBVAQuart = 0;
+            let countQuart = 0;
+
+            for (let i = 0; i < movimientos.length; i++) {
+                const m = movimientos[i];
+                if (m.categoria === 'Préstamo papá') {
+                    const delta = m.tipo === 'gasto' ? m.importe : -m.importe;
+                    pagadoBBVAPapa += delta;
+                    if (m.tipo === 'gasto') countPapa++;
+                } else if (m.categoria === 'Casa Quart') {
+                    const delta = m.tipo === 'gasto' ? m.importe : -m.importe;
+                    pagadoBBVAQuart += delta;
+                    if (m.tipo === 'gasto') countQuart++;
+                }
+            }
+
+            // Préstamo papá
+            const totalPapa = Number(configHitos.papaTotal) || 25600;
+            const previoPapa = Number(configHitos.papaPrevio) || 0;
+            const pagadoTotalPapa = Math.max(0, previoPapa + pagadoBBVAPapa);
+            const deudaVivaPapa = Math.max(0, totalPapa - pagadoTotalPapa);
+            const pctPapa = totalPapa > 0 ? Math.min(100, (pagadoTotalPapa / totalPapa) * 100) : 0;
+            cuotaMediaPapa = countPapa > 0 ? (pagadoBBVAPapa / countPapa) : 450;
+            const cuotasRestantesPapa = (deudaVivaPapa > 0 && cuotaMediaPapa > 0) ? Math.ceil(deudaVivaPapa / cuotaMediaPapa) : 0;
+
+            // Casa Quart
+            const totalQuart = Number(configHitos.quartTotal) || 239078.40;
+            const previoQuart = Number(configHitos.quartPrevio) || 0;
+            const pagadoTotalQuart = Math.max(0, previoQuart + pagadoBBVAQuart);
+            const pendienteQuart = Math.max(0, totalQuart - pagadoTotalQuart);
+            const pctQuart = totalQuart > 0 ? Math.min(100, (pagadoTotalQuart / totalQuart) * 100) : 0;
+
+            cont.innerHTML = `
+                <!-- Tarjeta 1: Préstamo papá -->
+                <div class="p-3.5 rounded-2xl bg-amber-50/70 dark:bg-amber-950/25 border border-amber-200/80 dark:border-amber-900/70 flex flex-col justify-between gap-2.5">
+                    <div>
+                        <div class="flex justify-between items-start gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="w-8 h-8 rounded-xl bg-white dark:bg-slate-900 border border-amber-200/60 dark:border-amber-800 flex items-center justify-center text-base shadow-sm">👨‍👦</span>
+                                <div>
+                                    <p class="text-xs font-extrabold text-slate-800 dark:text-white">Préstamo papá</p>
+                                    <p class="text-[10px] text-slate-500 dark:text-slate-400">Total: ${formatearEuros(totalPapa)}</p>
+                                </div>
+                            </div>
+                            <span class="text-[11px] font-black px-2 py-0.5 rounded-lg bg-amber-500/15 text-amber-800 dark:text-amber-300">${pctPapa.toFixed(1)}%</span>
+                        </div>
+
+                        <div class="w-full bg-amber-200/50 dark:bg-slate-800 rounded-full h-2 overflow-hidden mt-2.5">
+                            <div class="bg-amber-500 h-2 rounded-full" style="width: ${pctPapa}%"></div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2 pt-1.5 border-t border-amber-200/50 dark:border-amber-900/50 text-xs">
+                        <div>
+                            <span class="text-[9.5px] uppercase font-bold text-slate-400 block">Pagado Acum.</span>
+                            <strong class="text-emerald-700 dark:text-emerald-400">${formatearEuros(pagadoTotalPapa)}</strong>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-[9.5px] uppercase font-bold text-slate-400 block">Deuda Viva</span>
+                            <strong class="text-rose-600 dark:text-rose-400">${formatearEuros(deudaVivaPapa)}</strong>
+                        </div>
+                    </div>
+                    <p class="text-[10px] text-slate-500 dark:text-slate-400">
+                        ${countPapa} pagos en BBVA (${formatearEuros(pagadoBBVAPapa)})${cuotasRestantesPapa > 0 ? ` · ~${cuotasRestantesPapa} cuotas restantes` : ''}
+                    </p>
+                </div>
+
+                <!-- Tarjeta 2: Casa Quart -->
+                <div class="p-3.5 rounded-2xl bg-sky-50/70 dark:bg-sky-950/25 border border-sky-200/80 dark:border-sky-900/70 flex flex-col justify-between gap-2.5">
+                    <div>
+                        <div class="flex justify-between items-start gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="w-8 h-8 rounded-xl bg-white dark:bg-slate-900 border border-sky-200/60 dark:border-sky-800 flex items-center justify-center text-base shadow-sm">🏗️</span>
+                                <div>
+                                    <p class="text-xs font-extrabold text-slate-800 dark:text-white">Casa Quart</p>
+                                    <p class="text-[10px] text-slate-500 dark:text-slate-400">Total: ${formatearEuros(totalQuart)}</p>
+                                </div>
+                            </div>
+                            <span class="text-[11px] font-black px-2 py-0.5 rounded-lg bg-sky-500/15 text-sky-800 dark:text-sky-300">${pctQuart.toFixed(1)}%</span>
+                        </div>
+
+                        <div class="w-full bg-sky-200/50 dark:bg-slate-800 rounded-full h-2 overflow-hidden mt-2.5">
+                            <div class="bg-sky-600 h-2 rounded-full" style="width: ${pctQuart}%"></div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2 pt-1.5 border-t border-sky-200/50 dark:border-sky-900/50 text-xs">
+                        <div>
+                            <span class="text-[9.5px] uppercase font-bold text-slate-400 block">Pagado Acum.</span>
+                            <strong class="text-emerald-700 dark:text-emerald-400">${formatearEuros(pagadoTotalQuart)}</strong>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-[9.5px] uppercase font-bold text-slate-400 block">Pendiente</span>
+                            <strong class="text-slate-800 dark:text-slate-200">${formatearEuros(pendienteQuart)}</strong>
+                        </div>
+                    </div>
+                    <p class="text-[10px] text-slate-500 dark:text-slate-400">
+                        ${countQuart} pagos registrados en BBVA (${formatearEuros(pagadoBBVAQuart)})
+                    </p>
+                </div>
+            `;
+        }
+
+    </script>
+</body>
+</html>
